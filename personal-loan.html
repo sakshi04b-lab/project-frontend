@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Personal Loan</title>
+<link rel="stylesheet" href="assets/css/personal-loan.css">
+</head>
+<body>
+
+<!-- HERO SLIDER -->
+<section class="hero-slider">
+
+    <div class="slides">   <!-- 🔥 SAME NAME -->
+     <img src="assets/icons/per1.webp" alt="Personal Loan" class="hero-img">
+
+      
+    </div>
+
+    <!-- OVERLAY CONTENT -->
+    <div class="hero-content">
+        <span class="tag">PERSONAL LOAN</span>
+
+        <h1>
+            <span>INSTANT LOANS</span><br>
+            FOR ALL YOUR NEEDS
+        </h1>
+
+        <a href="#" class="hero-btn">Apply Now</a>
+    </div>
+
+
+</section>
+
+<section class="loan-content">
+
+    <h1 class="loan-title">PERSONAL LOAN</h1>
+
+    <!-- TABS -->
+    <div class="loan-tabs">
+        <a href="#">Documents Required</a>
+        <span>|</span>
+        <a href="#">Tracking</a>
+        <span>|</span>
+        <a href="#">EMI Calculator</a>
+        <span>|</span>
+        <a href="#">Procedure and Eligibility</a>
+        <span>|</span>
+        <a href="#">Interest Rate</a>
+        <span>|</span>
+        <a href="#">Credit Score</a>
+    </div>
+
+    <hr>
+
+    <!-- CONTENT -->
+    <div class="loan-text">
+        <p>
+            A personal loan can be availed when an individual has an immediate
+            requirement of funds, with minimal documentation, processing time
+            with immediate disbursal to Customer bank account. It serves as a
+            great option for individual for meeting their immediate financial
+            requirements.
+        </p>
+
+        <p>
+            We, at Muthoot Finance, understand our customers and provide them
+            with the perfect solutions for their requirements. One can apply
+            for a personal loan online as well for enhanced ease. Get in touch
+            with us to know your instant
+            <span class="highlight">personal loan eligibility</span>
+            & other terms and conditions.
+        </p>
+    </div>
+
+</section>
+
+<!-- ================= OUR PARTNERS ================= -->
+<section class="partners-section">
+
+    <h2>Our Partners</h2>
+
+    <div class="partners-wrapper">
+
+        <!-- LEFT ARROW -->
+        <button class="partner-arrow left" id="partnerPrev">&#10094;</button>
+
+        <!-- VIEWPORT -->
+        <div class="partners-viewport">
+            <div class="partners-track">
+
+                <div class="partner-item">
+                    <img src="assets/images/olyv.png" alt="Olyy">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/loantap.png" alt="LoanTap">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/afs.png" alt="Avira Finserv">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/googlepay.png" alt="Google Pay">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/finance.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/tolife.png">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/images/creditlink.png">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/images/buddyloan.png">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/images/ruloans.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/market.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/limited.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/fino.png">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/images/airtel.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/paisabazar.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/dialbank.png">
+                </div>
+
+                <div class="partner-item">
+                    <img src="assets/images/paynearby.png">
+                </div>
+                 <div class="partner-item">
+                    <img src="assets/images/phonepay.png">
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT ARROW -->
+        <button class="partner-arrow right" id="partnerNext">&#10095;</button>
+  </div>
+
+  <!-- ✅ VIEW MORE BUTTON (BOTTOM CENTER) -->
+  <div class="view-more">
+    <a href="blogs.html">VIEW MORE</a>
+  </div>
+
+</section>
+
+<section class="emi-section">
+
+  <h2>Personal Loan EMI Calculator</h2>
+
+  <p class="emi-desc">
+    Personal loans offer an easy way for individuals when they want to finance a long-term goal.
+    An important aspect is the <span>EMI</span> that you will be liable to pay.<br><br>
+    
+If you want to avail a personal loan from Muthoot Finance, you can use our <span>personal loan EMI calculator</span> to easily calculate the EMI you will have to pay even before you apply for your personal loan online. All you need to do is enter details such as the loan amount and loan tenure to calculate the monthly loan EMI.
+  
+  <div class="emi-wrapper">
+
+    <!-- LEFT -->
+    <div class="emi-left">
+
+      <!-- Loan Amount -->
+      <div class="emi-box">
+        <label>Loan amount</label>
+        <h3>₹ <span id="loanAmountText">100000</span></h3>
+
+        <input type="range" min="100000" max="2000000" step="50000"
+               value="100000" id="loanAmount">
+
+        <div class="range-text">
+          <span>Min ₹1,00,000</span>
+          <span>Max ₹20,00,000</span>
+        </div>
+      </div>
+
+      <!-- Tenure -->
+      <div class="emi-box">
+        <label>Loan tenure</label>
+        <h3><span id="tenureText">36</span> Months</h3>
+
+        <input type="range" min="12" max="72" step="1"
+               value="36" id="loanTenure">
+
+        <div class="range-text">
+          <span>12 Months</span>
+          <span>72 Months</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="emi-right">
+
+      <h4>Monthly EMI</h4>
+      <h1>₹ <span id="emiResult">0</span></h1>
+
+      <div class="emi-breakup">
+        <p>Principal amount <span>₹ <span id="principal">0</span></span></p>
+        <p>Total interest <span>₹ <span id="interest">0</span></span></p>
+        <p>Total amount <span>₹ <span id="total">0</span></span></p>
+      </div>
+
+      <button class="apply-btn">APPLY NOW</button>
+      <a href="#" class="privacy">PRIVACY POLICY</a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= REFER & EXPERT SECTION ================= -->
+<section class="refer-expert-section">
+
+  <!-- REFER A FRIEND -->
+  <div class="refer-card">
+
+    <div class="refer-left">
+      <h3>REFER A FRIEND*</h3>
+
+      <p>
+        Refer a friend & get a Chance to <br>
+        Win Exciting Muthoot Group Merchandise
+      </p>
+
+      <button class="refer-btn">REFER NOW</button>
+
+      <span class="terms">*T&C apply</span>
+    </div>
+
+    <div class="refer-right">
+      <img src="assets/images/bottle.png" alt="Gift">
+    </div>
+
+  </div>
+
+  <!-- ASK AN EXPERT -->
+  <div class="expert-card">
+
+    <div class="expert-left">
+      <h3>ASK AN EXPERT</h3>
+
+      <p><strong>CUSTOMER SUPPORT NO.:</strong><br>
+      1800 203 9039 (Mon-Fri, 10 AM to 6 PM)</p>
+
+      <p><strong>SALES SUPPORT NO.:</strong><br>
+      8767017711 (Missed Call)</p>
+
+      <p><strong>WRITE TO US:</strong><br>
+      plcustomersupport@muthootgroup.com</p>
+
+      <p><strong>BRANCH TIMINGS:</strong><br>
+      Mon-Sat, 9:30 AM to 6 PM</p>
+    </div>
+
+    <div class="expert-right">
+      <img src="assets/images/expert.png" alt="Support">
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= INFO SECTION ================= -->
+<section class="info-section">
+
+  <div class="info-container">
+
+    <h2>What Is A Personal Loan?</h2>
+
+    <p>
+      A personal loan comes in handy when you have an immediate financial
+      requirement with minimum turnaround time & it is also known as an
+      ‘all-purpose loan’. Unlike other secured loan products a personal loan
+      has easy eligibility criteria & documentation. Today, one can avail
+      instant personal loans to fulfil their personal needs.
+    </p>
+
+    <h2 class="second-heading">
+      How To Get An Instant Personal Loan Online?
+    </h2>
+
+    <p>
+      To get an instant personal loan online, you need to submit the required
+      documents along with your application. The lender will verify and approve
+      your request. Once approved, the loan amount is credited to your bank
+      account. To complete the process, submit an online or instant personal
+      loan application through the lender’s platform. You must then repay the
+      loan through EMIs (Equated Monthly Instalments) over the selected
+      repayment tenure.
+    </p>
+
+    <p>
+      A personal loan, if used judiciously, can also prove to be advantageous
+      for <span class="red-text">improving your credit score.</span>
+    </p>
+
+    <button class="info-btn">APPLY NOW</button>
+
+  </div>
+
+</section>
+
+
+<!-- ================= WHY CHOOSE SECTION ================= -->
+<section class="why-section">
+
+  <div class="why-container">
+
+    <h2>Why Choose An Easy Personal Loan?</h2>
+
+    <p>
+      An easy personal loan can help you take care of various financial needs in a convenient manner.
+      Major expenses can come up at any time without warning and could drain your savings.
+      In such situations, opting for a personal loan can be very helpful. Some of the common reasons
+      for applying for a personal loan can include financing a festive celebration,
+      constructing a house, fixing a car, etc.
+    </p>
+
+    <p>
+      In addition, a personal loan can also aid you in meeting any shortfall experienced
+      in purchasing a car or house, or in cases of medical contingencies,
+      or for the higher education of your children, among other things.
+      Going for a personal loan offers the easiest way to raise funds to make all
+      your future plans come true, that too in a quick manner.
+    </p>
+
+    <p>Let’s explore some of the other reasons why one can opt for a personal loan:</p>
+
+    <ul class="why-list">
+      <li><strong>Debt Consolidation:</strong> It aids you in consolidating your expenses as you can pay off your credit card bills or other debts on time.</li>
+
+      <li><strong>Flexibility of Use:</strong> you have the flexibility to use the loan for any expense</li>
+
+      <li><strong>Quick Approval:</strong> At the time of securing a personal loan, minimum documentation is required, which results in quicker processing.</li>
+
+      <li><strong>Reasonable Interest Rates:</strong> Another reason to go for personal loans is that they are available at reasonable interest rates.</li>
+    </ul>
+
+    <p>
+      All in all, numerous people are opting for instant personal loans today
+      for many different reasons and you can avail one too if you have a personal need to take care of.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ================= FACTORS SECTION ================= -->
+<section class="factors-section">
+
+  <div class="factors-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="factors-left">
+
+      <h2>Factors That Affect Personal Loan Eligibility</h2>
+
+      <p class="factors-intro">
+        Before you apply for a personal loan online, you should know about the
+        different factors that impact your eligibility for a personal loan.
+        These include:
+      </p>
+
+      <ul class="factors-list">
+
+        <li><strong>Geographic location:</strong> The area where you live plays an important role in determining your eligibility for a personal loan.</li>
+
+        <li><strong>Existing credit:</strong> If you are already repaying other loans your eligibility for a new loan will be affected.</li>
+
+        <li><strong>Housing situation:</strong> If you live in your own house, you have an increased chance of getting your personal loan application approved. This is because if you reside in a rental house, it reduces your disposable income, which will lead to lower eligibility of Personal loan.</li>
+
+        <li><strong>Income:</strong> The higher a person’s income, the higher is the loan amount they are eligible for. So, it may be said that your personal loan eligibility also depends on your income.</li>
+
+        <li><strong>Organisation:</strong> Another determining factor in your personal loan eligibility is the company for which you work. Working for a well-known company that holds a good reputation in the market ensures that you have a stable job.</li>
+
+        <li><strong>Credit history:</strong> Your credit history and 
+          <span class="red-highlight">credit score</span> have the largest impact on your eligibility.The tenure, the interest rate, and the total loan amount that you can borrow will depend on this.
+        </li>
+
+      </ul>
+
+      <p class="factors-end">
+        If individuals want to improve their eligibility for personal loans,
+        they should pay their loan EMIs and credit card dues on time and in full,
+        decrease their existing debt and minimise credit utilisation.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= INTEREST RATE FACTORS SECTION ================= -->
+<section class="interest-section">
+
+  <div class="interest-container">
+
+    <div class="interest-left">
+
+      <h2>Factors That Impact Interest Rates On Personal Loans</h2>
+
+      <p class="interest-intro">
+        Another thing that you should be aware of before you apply for a personal loan online is the interest rate and the factors that affect it.
+      </p>
+
+      <ul class="interest-list">
+        <li><strong>Income :</strong> At the time of deciding the interest rate, loan providers consider the income of the applicant. People with high income may be offered a lower interest rate. Individuals with lower annual incomes may have to pay a higher interest rate.</li>
+
+        <li><strong>Nature of the employment:</strong> Interest rates offered may differ on the basis of whether the applicant is salaried with regular employment.</li>
+
+        <li><strong>Employer details:</strong> There is an increased chance of a financial institution offering you a lower rate of interest if you work at a reputed organization.</li>
+      </ul>
+
+      <h2 class="second-title">How To Get Low Interest Personal Loans?</h2>
+
+      <p class="interest-intro">
+        When you are about to apply for a personal loan online, there are certain tips that can prove to be helpful in availing a lower rate of interest. Some of these tips include:
+      </p>
+
+      <ul class="interest-list">
+
+        <li><strong>Improve Your Credit Score:</strong> A high credit score denotes that an individual is creditworthy. A lender will offer lower personal loan interest rates to an applicant with a high credit score. So, before you apply for a personal loan online, you should check your credit score.</li>
+
+        <li><strong>Do Not Miss Repayments:</strong> If you miss a credit card or a loan repayment, your credit score gets affected in an adverse manner. Loan providers generally consider your repayment history before deciding the interest rate for a personal loan. Individuals who have paid their past EMIs as well as credit card bills on time are more likely to be charged a lower interest rate.</li>
+
+        <li><strong>Look out for offers:</strong> During festive occasions, financial institutions generally offer special interest rates for a limited period of time. You may be offered a lower interest rate if you apply for a loan when such offers are available.</li>
+
+      </ul>
+
+      <p class="suggested-read">
+        Suggested Read: <span>8 Personal Loan Hacks to Save Big!</span>
+      </p>
+<button class="info-top-btn">APPLY NOW</button>
+    </div>
+  </div>
+</section>
+
+<section class="info-top-section">
+
+  <div class="info-top-container">
+
+    <h2>Things To Know Before Applying For An Instant Personal Loan</h2>
+
+    <p>Some important points to consider before apply instant personal loan are:</p>
+
+    <ul>
+      <li><strong>Analyse the necessity of loan:</strong> The purpose of taking personal loans or any other loan for that matter is generally to meet immediate financial needs. So, if you can handle your financial situation without availing the loan, you must restrain from getting it.</li>
+
+      <li><strong>Penalty Charges:</strong> If you don’t pay your EMIs/dues on time, a high penalty will be charged.</li>
+
+      <li><strong>Borrow within your means:</strong> When you apply for an instant personal loan, ensure you borrow within your repayment capacity. An individual should opt for a personal loan carefully after conducting thorough research. You should also understand both the benefits and costs involved before availing an instant personal loan.</li>
+    </ul>
+
+    <h2>What Documentation Is Required At Muthoot Finance For A Personal Loan ?</h2>
+
+    <p>
+      Latest salary slip, salary credit bank statement & KYC documents are required to be submitted for salaried individuals for applying for a personal loan from Muthoot Finance. You will also be required to submit additional documents as decided by the sanctioning authority. You can read more about the documentation that is required for availing a personal loan by Muthoot Finance in our  <span class="red-link">Loan Policy</span>.
+    </p>
+
+    <p>
+      A collateral-free instant personal loan online for salaried individuals and self-employed individuals is sanctioned after documentation and verification to assess the credit worthiness, local standing, integrity, and repayment capacity of the borrower. Apart from this, individuals who can provide collateral in the form of any tangible security, like LIC policies, RBI bonds, or NSCs, and existing Muthoot finance customers with an excellent track record can also apply for a personal loan without salary slip submission.
+     </p>
+     <div class="btn-center">
+   <button class="info-top-btn">APPLY NOW</button>
+</div>
+
+  </div>
+</section>
+
+<!-- ================= TOP USES SECTION ================= -->
+<section class="top-uses-section">
+
+  <div class="top-uses-container">
+
+    <h2>Top Uses For A Personal Loan: How It Can Help You</h2>
+
+    <p class="top-intro">
+      There are no restrictions on the end use of the funds availed under a personal loan without collateral.
+      An online personal loan can be used for several purposes, including:
+    </p>
+
+    <ul class="top-uses-list">
+      <li><strong>Medical Expenses:</strong> Personal loans can help you meet unexpected medical bills.</li>
+
+      <li><strong>Wedding Expenses:</strong> Weddings are generally a grand affair in India, which requires adequate finances. An online personal loan can also be used to finance a wedding.</li>
+
+      <li><strong>Debt Consolidation:</strong> Make financial commitments easy with personal loans by consolidating multiple high-interest debt, like credit card repayments, under a relatively low-interest personal loan.</li>
+
+      <li><strong>Vacations:</strong> Financial restraints should not stop you from taking a well-deserved break to travel. A personal loan can help you finance your vacation plans.</li>
+
+      <li><strong>Home Improvements or Renovation:</strong> You can apply for a personal loan online in situations where the actual costs of the project exceed your budget.</li>
+
+      <li><strong>Kids’ Education:</strong> Education is quite expensive today. But with easy personal loans, you can significantly reduce the financial strain.</li>
+
+      <li><strong>Improving Your Credit Score:</strong> Taking a personal loan, whether it is for debt consolidation or for maintaining a healthy debt-to-income ratio, along with making timely repayments improves your credit score over time.</li>
+    </ul>
+
+    <h2 class="tips-heading">
+      Tips To Increase Your Chances Of Getting A Personal Loan
+    </h2>
+
+    <p class="top-intro">
+      There are several measures that you can take to improve your chances of getting an unsecured personal loan.
+    </p>
+
+    <ul class="top-uses-list">
+      <li>Use a personal loan calculator to understand your personal loan eligibility, so you can apply for the right loan amount.</li>
+     <li>Improve your credit score.</li>
+      <li>Avoid making multiple personal loan applications.</li>
+      <li>Check the eligibility criteria for a personal loan as set by the lender</li>
+      <li>Put in due research for choosing the right personal loan provider.</li>
+      <li>Pay off some of your existing debts to ensure a healthy debt-to-income ratio.</li>
+      <li>Improve your eligibility for availing yourself of a personal loan without collateral by applying with a co-applicant.</li>
+      <li>Ensure income and job stability before applying for a personal loan.</li>
+    </ul>
+
+  </div>
+
+</section>
+
+
+<section class="testimonial-section">
+
+  <h2 class="testimonial-title">WHAT OUR CUSTOMERS HAVE TO SAY</h2>
+
+  <div class="testimonial-container">
+
+    <button class="arrow prev">&#10094;</button>
+
+    <div class="slider">
+      <div class="slider-track">
+
+        <div class="card">
+          <p>
+            I got an instant personal loan and I must say I am immensely satisfied
+            with my overall experience. They offer personal loans at reasonable rates.
+          </p>
+          <h4>Navya Singh</h4>
+        </div>
+
+        <div class="card">
+          <p>
+            One of the best options for self-employed looking for personal loans.
+            The interest rates are generally pretty high for such loans but that's not the case at TezTecch finance. One can apply for a personal loan online with TezTecch Finance  too, which is another plus point for me.
+          </p>
+          <h4>Nikita Sachdeva</h4>
+        </div>
+
+        <div class="card">
+          <p>
+            TezTecch Finance offer the best rate for a personal loan for self-employee individuals.I was loooking for a quick financial fix and available a personal loan from them. The entire proccess of taking the loan from TezTecch Finance is very simple.
+          </p>
+          <h4>Arpit Verma</h4>
+        </div>
+
+        <div class="card">
+          <p>
+            When I heard that one can avail a personal loan from TezTecch Finance, I went ahead and took a personal loan from them. With TezTecch Finance, one can apply for a personal loan without a PAN card using their Ddhar Card. I had great overall experience comapany.
+          </p>
+          <h4>Vaibhav Rana</h4>
+        </div>
+
+        <div class="card">
+          <p>
+            TezTecch Finance is my first choice for personal loans. They have flexible repayment schemes and very attractive rates of interest for thir loans, which makes them one of the best financial service providers around.
+          </p>
+          <h4>Marut Talwar</h4>
+        </div>
+
+        <div class="card">
+          <p>
+           We needed more funds apart from the apprived home loan amount in order to buy our dream home. that's when we decided to get a personal loan from TezTecch Finance. The easy documentation and simple proccess relly made the whole proccess seem effortless. Even to thsis day, I look back at how TezTecch Finance helped us cross the line.
+          </p>
+          <h4>Maninder Singh</h4>
+        </div>
+
+<div class="card">
+          <p>
+            A personal loan givs you easy access to money when you required it the most! I available a personal loan from TezTecch Finance whenI wanted ti renovate my home. The overall process was a quick one. I only had my Adhar Card, but gettting an instant personal loan was not difficult.
+          </p>
+          <h4>Sonam Anand</h4>
+        </div>
+      </div>
+    </div>
+
+    <button class="arrow next">&#10095;</button>
+
+    
+  </div>
+
+</section>
+
+<section>
+<div class="container">
+    <h1>Personal Loan FAQs</h1>
+
+    <div class="faq-box">
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>When can I opt for a Personal Loan from Muthoot Finance?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                There is no fixed time as to when you can apply for personal loans as they are essentially multi-purpose loans. Whenever you have a requirement, you can opt for a personal loan from Muthoot Finance. Some of the common reasons for which people apply for personal loans include finance weddings, renovate or build a house, expand their business, and for a medical emergency, among others.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What are the eligibility criteria for availing a personal loan from Muthoot Finance ?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Personal loans by Muthoot Finance are available for salaried employees from Public Sector units and other reputed institutions. We also offer personal loans for self-employed individuals. All other individuals who give 100% collateral security which can be in the form of RBI bonds, LIC policies, NSCs, or any other tangible security also have eligibility to avail personal loans too.<br>
+                In terms of personal loan eligibility, you should know that Muthoot Finance may stipulate fulfilment of particular minimum criteria such as net salary, age, years of service remaining, total years of service, and owning a house depending on the person’s risk profile. Muthoot Finance also possesses the right to not approve an application if any of the criteria are not fulfilled, or without having to assign any particular reason.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What are the interest rates for a personal loan at Muthoot Finance ?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Interest rates for personal loans at Muthoot Finance are fixed on the basis of the cost of funds, risk assessment, cost of operations, etc. and may vary for different schemes and different borrower categories. The recovery of processing charges as decided from time to time can also take place.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What do the terms settlement, default and closed mean? Does it affect my credit score?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+               <strong>Loan closed/closure:</strong> A loan is marked close when the borrower pays all the loan amount (principal amount + interest) in a timely manner without any failure.
+               <strong>Loan settlement:</strong>It refers to a situation of obtaining a loan from a bank or NBFC, but you are unable to make payments owing to a sickness, an injury, a loss of employment, or another reason. In this case, you notify the lender of your position and request that you be given some time off before beginning repayments. The lender may offer you a one-time personal loan settlement option in which you take some time off and then pay off the debt all at once. The credit report will reflect this loan's status as "settled" after it has been repaid in full.<br>
+              <strong>Loan default:</strong> It is a situation when the borrower omits to pay the repayments of his loan amount for an unspecified period of time.<br>
+              Defaulting a loan and loan settlement can drastically reduce a borrower's credit score, which further negatively impacts their future eligibility for credit. On the other hand, the closure of personal loans positively impacts the credit score.
+              </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What are the minimum and maximum loan limits offered by Muthoot Finance for a personal loan?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                The loan amount which you are eligible to borrow may differ on the basis of your monthly income. At the time of calculating the loan amount, your monthly income as well as expenses are considered.<br>
+                At Muthoot Finance, we offer loans starting from INR 50,000* (the minimum personal loan limit) for salaried individuals. You can read our Loan Policy to know more about the minimum and maximum limits for different types of borrowers.*T&C Apply
+ 
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Up to what amount can I avail as a personal loan from Muthoot Finance ?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                The personal loan amount that you can avail depends on certain factors. The loan amount an individual is eligible to borrow varies based on their monthly income. During the calculation of the loan amount, an individual’s monthly income and expenses are taken into account. You can always get in touch with us to know more on the subject.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How can I make repayment towards my EMI & other charges ?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                1) You can repay the loan via EMI
+
+2) Via iMuthoot mobile app
+
+3) Virtual account via your Net banking
+
+4) UPI apps
+
+5) To pay online click here
+              </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can I apply for a personal loan jointly with my spouse?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                You can jointly apply for a personal loan offline and online with your spouse by visiting the Muthoot Finance website or your nearest branch. It is frequently simpler to obtain loans if you have a co- applicant. When a borrower applies for a personal loan with a co-applicant, their credit score and income are combined with their co-applicants. Moreover, you can also avail of a joint personal loan with your parents and siblings. To know about eligibility criteria, interest rates, repayment options etc., contact us at our customer support no. - 080-68436919 (Mon-Fri, 10 AM to 6 PM).
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What is the tenure of a personal loan?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                The maximum tenure for personal loans differs from lender to lender to ensure that the borrowers can choose as per their financial situation and goals. However, the maximum tenure period for a personal loan that Muthoot Finance offers is five years. Before applying for an instant personal loan online, on our website, you can get an idea of your monthly EMI with the help of a <span>personal loan EMI calculator</span> by adding the estimated loan amount and tenure.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How is the personal loan disbursed?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                When a person submits all the necessary documents required in the bank, then the bank officials verify them, and after approval, the personal loan amount is disbursed to the customer's bank account.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How long does it take for a personal loan to be disbursed?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Today getting a personal loan is handy and hassle-free. At Muthoot Finance, with minimal documentation, quick processing and reasonable interest rates, you can get an instant personal loan. After filling out the loan application, submit the required documents like bank statements for income proof, address proof, identity proof etc., to the bank. The loan amount will be disbursed as soon as your proofs and documents are validated by the concerned authorities.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Is there any Balance Transfer offer on a personal loan? Are there any benefits of this balance transfer?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes, you have the option of a balance transfer when you take a personal loan. A Personal Loan balance transfer is the procedure by which a borrower moves the whole outstanding personal Loan amount from one bank to another. Typically, it occurs when the new bank offers a reduced interest rate on the outstanding loan balance. Therefore, the main goal of a personal loan transfer is to lessen the total amount of debt.<br>
+                The primary benefit of a personal loan balance transfer is to lessen the borrower's interest burden. Moreover, you can opt for a lender that offers top-up loans at competitive rates of interest to ensure that you do not have to face any financial constraints.
+              </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Are there any tax benefits associated with personal loans?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Personal loans do provide tax advantages depending on how the loan is used. The Indian Income Tax Act permits tax deductions for loans taken out for particular objectives, such as education, home improvement or purchase, business expansion, etc.<br>
+                Property construction: According to Section 24 of the IT Act, if the loan amount is utilised to buy or build a home, the interest paid can be deducted from your taxable income.<br>
+                Business expansion or purchase of assets: If the loan money is used for any other business purpose or to acquire assets other than real estate, the interest paid is added to the acquisition cost. This will reduce the capital gains and, in return, the tax liability.
+              </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What is a personal loan, and how does it differ from other types of loans?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                A personal loan is an unsecured loan that can be used for various purposes, such as debt consolidation, home improvements, and paying off medical bills. Unlike secured loans, personal loans do not require any collateral. They typically have higher interest rates due to increased risk for the lenders. Personal loans offer flexible use compared to specific purpose loans and have fixed repayment terms, making them different from resolving credit lines and credit cards.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How long does it take to get a personal loan from Muthoot Finance ?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                After you apply for a personal loan with Muthoot Finance and your documents and proofs have been verified, the loan amount is disbursed to you as soon as possible. You can apply for an instant personal loan with us to get the process started.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What are the differences between secured and unsecured personal loans?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Secured personal loans require collateral, like property or a car, which the lender can seize if the borrower fails to repay. Due to reduced lender risk, secured personal loans often have lower interest rates. Unsecured personal loans, on the other hand, do not require collateral, relying on the borrower’s creditworthiness instead. These types of loans typically have higher interest rates and stricter eligibility requirements.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can the loan amount be increased after the personal loan is sanctioned?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Once a personal loan is sanctioned, increasing the loan amount is usually impossible within the same loan agreement. However, you can apply for a top-up or new loan if you need additional funds. Approval of these loans depends on your creditworthiness and repayment history. Some lenders offer you the option to refinance the existing loan to a higher amount, but this also requires a fresh loan application process and credit history evaluation.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What happens if I miss a repayment or default on my personal loan?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+               If you happen to miss a repayment or default on a personal loan, it can lead to several serious consequences. Initially, you will incur late fees and increased interest charges. It can negatively impact your credit score, making your future borrowing more difficult and expensive. Continued default may lead to collective actions, where the lender can take legal steps to recover the remaining debt, potentially seizing assets or garnishing wages.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can I apply for a personal loan with a low credit score?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes. You can apply for a personal loan with a low credit score, but it can be a little challenging. The lenders might offer higher interest rates or require a co-signer to mitigate the risk. Some financial institutions specialising in personal loans provide credit for individuals with poor credit scores, but these often come with less favourable terms. To overcome this, consider improving your credit score or explore alternatives like secured loans, which can be relatively more straightforward to obtain despite a low credit score.
+            </div>
+        </div>
+
+         <div class="faq-item">
+            <div class="faq-question">
+                <span>Can I apply for a personal loan jointly with another person?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes. You can apply for a personal loan jointly with another individual. This is commonly done to increase your chances of approval or qualify for a larger loan amount based on your creditworthiness and income. Joint applicants share equal responsibility for repaying the loan, and both credit scores are considered during the approval process. Choosing a co-applicant with a good credit score who can meet the financial obligations to avoid defaults or complications is important.
+            </div>
+        </div>
+
+
+         <div class="faq-item">
+            <div class="faq-question">
+                <span>What are the different types of interest rates available for personal loans (fixed vs. variable)?</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+               Personal loans offer two primary types of interest rates to borrowers, namely fixed and variable. A fixed interest rate remains constant throughout the loan tenure, providing predictable monthly payments. In contrast, a variable interest rate can fluctuate based on market conditions, potentially lowering or increasing your monthly repayments over time. Hence, choose the type of interest rate based on your risk tolerance and economic outlook.
+            </div>
+        </div>
+    </div>
+</div>
+</section>  
+
+<!-- ================= POPULAR SEARCHES ================= -->
+<section class="popular-searches">
+
+    <h3>Popular Searches</h3>
+
+    <div class="search-tags">
+        <a href="#">Personal Loan Interest Rate</a>
+        <a href="#">Personal EMI Loan Calculator</a>
+        <a href="#">Personal Loan Eligibility</a>
+        <a href="#">Personal Loan Documents</a>
+        <a href="#">Track Personal Loan Application Status</a>
+        <a href="#">KYC For Personal Loan </a>
+        <a href="#">Tyes of Personal Loan</a>
+        <a href="#">Personal Loan Preclosure Guide</a>
+        <a href="#">Personal Loan for NRIs</a>
+        <a href="#">Steps to Apply Personal Loan on Adhar and PAN Card</a>
+        <a href="#">Credit Score For Persoanl Loan</a>
+    </div>
+
+</section>
+
+<section class="muthoot-blog">
+
+  <div class="blog-title">
+    <h2>BLOG</h2>
+    <h3>LIFE TRANSFORMING STORIES</h3>
+  </div>
+
+  <div class="blog-layout">
+
+    <!-- LEFT BIG CARD -->
+    <div class="blog-card big-card">
+      <img src="assets/images/blog4.png">
+      <div class="blog-overlay">
+        <p>Why Gold Is a Safe Haven Asset: Meaning, Benefits & Real Examples</p>
+        <span class="blog-btn">KNOW MORE</span>
+      </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="blog-center">
+
+      <div class="blog-card mid-card">
+        <img src="assets/images/blog12.png">
+        <div class="blog-overlay">
+          <p>Understanding Gold Bees: How it Works, Net Asset Value, Returns and More</p>
+       <span class="blog-btn">KNOW MORE</span>
+        </div>
+      </div>
+
+      <div class="center-text">
+        <div class="text-card">
+          <h4>Gold or Bitcoin – Best Investment for Value Retention</h4>
+          <p>In the evolving world of investing, wealth preservation remains one of the most important...</p>
+          <a href="#">Read More</a>
+        </div>
+
+        <div class="text-card">
+          <h4>Gold vs Silver: Which is Better as an Investment?</h4>
+          <p>Is silver a good investment? Or gold? It’s common for investors to get confused.</p>
+          <a href="#">Read More</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT STORIES -->
+    <div class="blog-right">
+
+      <div class="video-card">
+        <img src="assets/images/story1.png">
+        <span class="play-btn">▶</span>
+        <p>Alok Saha from Kolkata expanded his Clothing Business.</p>
+      </div>
+
+      <div class="video-card">
+        <img src="assets/images/story2.png">
+        <span class="play-btn">▶</span>
+        <p>Sakina Bano from Delhi established her Salon Business.</p>
+      </div>
+
+    </div>
+
+  </div>
+  <!-- ✅ VIEW MORE BUTTON (BOTTOM CENTER) -->
+  <div class="view-more">
+    <a href="blogs.html">VIEW MORE</a>
+  </div>
+
+</section>
+
+<section class="services-section">
+
+  <div class="services-title">
+    <h2>SERVICES WE PROVIDE</h2>
+  </div>
+
+ <!-- SLIDER WRAPPER -->
+  <div class="services-slider-wrapper">
+
+    <!-- LEFT ARROW -->
+    <button class="arrow left" id="leftBtn">&#10094;</button>
+
+    <!-- SLIDER -->
+    <div class="services-slider" id="servicesSlider">
+
+    <div class="service-card">
+      <img src="assets/icons/gold1.png">
+      <h4>Gold Loan</h4>
+      <p>Avail loans instantly against your gold at attractive interest rates.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/cibil1.png">
+      <h4>CREDIT SCORE</h4>
+      <p>Significance of CIBIL/credit score in your loan application.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/personal.png">
+      <h4>Personal Loan</h4>
+      <p>Quick personal loans to meet your urgent financial requirements.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/small1.png">
+      <h4>Business Loan</h4>
+      <p>Expand your business with easy and flexible loan options.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/insurance1.png">
+      <h4>Insurance</h4>
+      <p>Secure your future with trusted insurance plans.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/sme1.png">
+      <h4>SME Loan</h4>
+      <p>SME Loan for all your Business needs.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/corporate1.png">
+      <h4>CORPORATE BUSINESS LOAN</h4>
+      <p>Corporate Business Loan at Best Interest rates.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    
+    <div class="service-card">
+      <img src="assets/icons/vehicle1.png">
+      <h4>VEHICLE LOAN</h4>
+      <p>Hassle-free financing to bring home your dream car.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/mutual1.png">
+      <h4>MUTUAL FUNDS</h4>
+      <p>Let your money grow with our expert solutions.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/money1.png">
+      <h4>MONEY TRANSFER</h4>
+      <p>Send money across the world with our trusted services.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/ncd1.png">
+      <h4>NCD</h4>
+      <p>Substantial returns with liquidity and risk management.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/custom1.png">
+      <h4>CUSTOM OFFERS</h4>
+      <p>Take advantage of our best discount offers.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/pan1.png">
+      <h4>PAN CARD</h4>
+      <p>Simple and hassle-free procedures for getting your PAN Card.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+     <div class="service-card">
+      <img src="assets/icons/micro1.png">
+      <h4>MICRO FINANCE</h4>
+      <p>Create a sustainable livelihood with our micro finance solutions.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/digital1.png">
+      <h4>DIGITAL AND CASHLESS</h4>
+      <p>Cashless solutions for modern times.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/rewards1.png">
+      <h4>MILLIGRAM REWARDS</h4>
+      <p>Unique & Simple way to earn Gold with every transaction.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/nps1.png">
+      <h4>NPS</h4>
+      <p>Avail National Pension Scheme through us.</p>
+      <a href="#">Learn More</a>
+    </div>
+
+    <div class="service-card">
+      <img src="assets/icons/bank1.png">
+      <h4>Bank Mapping</h4>
+      <a href="#">Learn More</a>
+    </div>
+    </div>
+
+    <!-- RIGHT ARROW -->
+    <button class="arrow right" id="rightBtn">&#10095;</button>
+ </div>
+</section>
+
+
+<!-- ================= NEWSLETTER ================= -->
+<section>
+<div class="newsletter-container">
+  <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+  
+  <div class="form-box">
+    <input type="email" id="email" placeholder="E-Mail" required>
+    <button onclick="submitEmail()">SUBMIT</button>
+  </div>
+
+  <p id="message" class="message"></p>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+     <div class="footer-col">
+    <h4>SERVICES</h4>
+    <ul>
+        <li><a href="gold-loan.html">Gold Loan</a></li>
+        <li><a href="housing-finance.html">Housing Finance</a></li>
+        <li><a href="personal-loan.html">Personal Loan</a></li>
+        <li><a href="smallbusiness-loan.html">Small Business Loan</a></li>
+        <li><a href="insurance.html">Insurance</a></li>
+        <li><a href="sme-loan.html">SME Loan</a></li>
+        <li><a href="corporate.html">Corporate Business Loan</a></li>
+        <li><a href="vehicle.html">Vehicle Loan</a></li>
+        <li><a href="mutual-funds.html">Mutual Funds</a></li>
+    </ul>
+</div>
+
+        <div class="footer-col">
+            <h4>TOOLS & CALCULATOR</h4>
+            <ul>
+                <li><a href="gold-loan.html">Gold Loan Calculator</a></li>
+                <li><a href="personal-loan.html">Personal Loan Calculator</a></li>
+                <li><a href="mutual-funds.html">Mutual Fund Calculator</a></li>
+                <li><a href="cibil.html">CIBIL Score</a></li>
+            </ul>
+            </div>
+<div class="footer-col">
+             <h4>NEWS</h4>
+            <ul>
+                <li><a href="rating.html">Ratings</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>CUSTOMER SERVICE</h4>
+            <ul>
+                <li>Customer Service</li>
+                <li><a href="notice-to-custoner.html"> Notice to Customer</a></li>
+                </ul>
+        </div>
+       
+
+        <div class="footer-col">
+            <h4>POLICY</h4>
+            <ul>
+                <li><a href="fair.html">Fair Practices Code</a></li>   
+                <li><a href="loan.html">Loan Policy</a></li>
+            </ul>
+            </div>
+
+             <div class="footer-col">
+
+           <h4>CONTACT</h4>
+            <ul>
+                <li>General Queries</li>
+                <li>NCD Queries</li>
+                <li>Branch Locator</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+    <p>FOLLOW US ON</p>
+
+    <div class="social-icons">
+        <a href="#" class="icon facebook">
+            <img src="assets/images/facebook.png" alt="Facebook">
+        </a>
+
+        <a href="#" class="icon twitter">
+            <img src="assets/images/twitter.png" alt="Twitter">
+        </a>
+
+        <a href="#" class="icon youtube">
+            <img src="assets/images/youtube.png" alt="YouTube">
+        </a>
+
+        <a href="#" class="icon instagram">
+            <img src="assets/images/instagram.png" alt="Instagram">
+        </a>
+    </div>
+</div>
+
+
+    <h4 style="margin-top:20px;">DOWNLOAD APP</h4>
+    <img src="assets/images/unnamed.webp" style="width:130px;">
+    <img src="assets/images/google-play.webp" style="width:130px;">
+    <img src="assets/images/app-store.webp" style="width:130px;">
+</div>
+
+<div class="footer-disclaimer">
+    <p>
+        Beware of spam mails sent by fraudsters in the name of TezTecch GROUP/TezTecch FINANCE offering loans in Indian Rupee/Foreign currencies. 
+        TezTecch Finance Ltd Sanctions loans only against pledge of gold ornaments.
+    </p>
+
+    <p>
+        TezTecch FINANCE LTD.<br>
+        Reg Office: Muthoot Finance Limited, NH Bypass, Palarivattom, Kochi - 682028 Kerala, India.<br>
+        ©2024 All Rights Reserved. Privacy Policy.
+    </p>
+</div>
+
+</footer>
+
+<script>
+const viewport = document.querySelector(".partners-viewport");
+const prevBtn = document.getElementById("partnerPrev");
+const nextBtn = document.getElementById("partnerNext");
+
+const scrollAmount = 320; // ek logo ke approx width
+
+nextBtn.addEventListener("click", () => {
+    viewport.scrollBy({
+        left: scrollAmount,
+        behavior: "smooth"
+    });
+});
+
+prevBtn.addEventListener("click", () => {
+    viewport.scrollBy({
+        left: -scrollAmount,
+        behavior: "smooth"
+    });
+});
+</script>
+
+<script>
+const loanAmount = document.getElementById("loanAmount");
+const loanTenure = document.getElementById("loanTenure");
+
+const loanAmountText = document.getElementById("loanAmountText");
+const tenureText = document.getElementById("tenureText");
+
+const emiResult = document.getElementById("emiResult");
+const principal = document.getElementById("principal");
+const interest = document.getElementById("interest");
+const total = document.getElementById("total");
+
+const annualRate = 12; // 12% interest
+
+function calculateEMI(){
+    let P = loanAmount.value;
+    let N = loanTenure.value;
+    let R = annualRate / 12 / 100;
+
+    let EMI = (P * R * Math.pow(1+R, N)) /
+              (Math.pow(1+R, N) - 1);
+
+    EMI = Math.round(EMI);
+    let totalPay = EMI * N;
+    let totalInterest = totalPay - P;
+
+    loanAmountText.innerText = Number(P).toLocaleString();
+    tenureText.innerText = N;
+
+    emiResult.innerText = EMI.toLocaleString();
+    principal.innerText = Number(P).toLocaleString();
+    interest.innerText = totalInterest.toLocaleString();
+    total.innerText = totalPay.toLocaleString();
+}
+
+loanAmount.addEventListener("input", calculateEMI);
+loanTenure.addEventListener("input", calculateEMI);
+
+calculateEMI();
+</script>
+
+
+<script>
+const track = document.querySelector(".slider-track");
+const cards = document.querySelectorAll(".card");
+const next = document.querySelector(".next");
+const prev = document.querySelector(".prev");
+
+let index = 0;
+const visibleCards = 3;
+const totalCards = cards.length;
+
+next.addEventListener("click", () => {
+  index++;
+  if (index > totalCards - visibleCards) {
+    index = 0;  // reset to start
+  }
+  moveSlide();
+});
+
+prev.addEventListener("click", () => {
+  index--;
+  if (index < 0) {
+    index = totalCards - visibleCards; // go to last
+  }
+  moveSlide();
+});
+
+function moveSlide() {
+  const cardWidth = cards[0].offsetWidth + 30;
+  track.style.transform = `translateX(-${index * cardWidth}px)`;
+}
+</script>
+
+<script>
+document.querySelectorAll(".faq-question").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const item = btn.parentElement;
+
+        document.querySelectorAll(".faq-item").forEach(i => {
+            if (i !== item) {
+                i.classList.remove("active");
+                i.querySelector(".icon").textContent = "+";
+            }
+        });
+
+        item.classList.toggle("active");
+        btn.querySelector(".icon").textContent =
+            item.classList.contains("active") ? "−" : "+";
+    });
+});
+</script>
+
+</script>
+<script>
+  const slider = document.getElementById("servicesSlider");
+  const leftBtn = document.getElementById("leftBtn");
+  const rightBtn = document.getElementById("rightBtn");
+
+  rightBtn.addEventListener("click", () => {
+    slider.scrollLeft += 300;
+  });
+
+  leftBtn.addEventListener("click", () => {
+    slider.scrollLeft -= 300;
+  });
+</script>
+
+
+
+<script>
+function submitEmail() {
+  var emailInput = document.getElementById("email");
+  var email = emailInput.value.trim();
+  var message = document.getElementById("message");
+
+  if (email === "") {
+    message.textContent = "Please enter email!";
+    message.className = "message error";
+    return;
+  }
+
+  // Get stored emails
+  var storedEmails = JSON.parse(localStorage.getItem("subscribedEmails")) || [];
+
+  if (storedEmails.includes(email)) {
+    message.textContent = "Email already exists!";
+    message.className = "message error";
+  } else {
+    storedEmails.push(email);
+    localStorage.setItem("subscribedEmails", JSON.stringify(storedEmails));
+    message.textContent = "Thanks for subscribing!";
+    message.className = "message success";
+    emailInput.value = "";
+  }
+}
+</script>
+
+</body>
+</html>

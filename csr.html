@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Responsibility</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="assets/css/csr.css">
+</head>
+
+<body>
+    <!-- Breadcrumb -->
+<div class="breadcrumb">
+    Home &nbsp;›&nbsp; CSR
+</div>
+
+
+   <section class="csr-hero">
+    <div class="overlay"></div>
+
+        <!-- TEXT -->
+        <div class="csr-content">
+            <span class="tag">SOCIAL RESPONSIBILITY</span>
+
+            <h1>
+                WITH A <br>
+                <span>COMMITMENT</span><br>
+                TO <span>GIVE BACK</span>
+            </h1>
+        </div>
+
+    </section>
+
+    <div class="container white-bg">
+    <h1>CORPORATE SOCIAL RESPONSIBILITY</h1>
+
+    <p>
+     All CSR initiatives by Muthoot Finance are implemented under the umbrella CSR initiative, “Haathi Mera Saathi”. In an age where society expects the corporate sector to step in and take up the responsibility for community growth, The Muthoot Group’s CSR initiatives centre around sustainability. Fostering a spirit of reliability and a framework driven by integrity, we focus on the classes of the economy that have little or no trust in the financial system of the country. Our aim is to reinforce their belief in the country’s financial system by being a bankable organisation, as we have been for the past 133 years. The Corporate Social Responsibility Committee of the Board consists of three or more directors. Out of these, at least one director shall be an independent director and head the committee. </p>
+
+    <p>
+     Muthoot Finance has been continually setting benchmarks for responsibility towards corporates as well as the  community. By harnessing untapped resources that can help improve economic and social health, we work towards achieving a balance between corporate practices and community welfare with a commitment to creating a sustainable future.
+    </p>
+  </div>
+
+ <section class="csr-components">
+  <div class="container grey-bg">
+      
+      <h2>COMPONENTS OF CSR</h2>
+      
+      <p class="subtitle">
+        Corporate Social Responsibility at Muthoot Finance comprises of an economic, legal, and philanthropic outlook.
+      </p>
+
+      <div class="word-cloud">
+
+        <span class="big" data-target="education">EDUCATION</span>
+        <span class="bigger" data-target="management">MANAGEMENT</span>
+        <span class="big" data-target="resources">RESOURCES</span>
+
+        <span class="bigger" data-target="nonprofit">NON-PROFIT</span>
+        <span class="big" data-target="corporate">CORPORATE</span>
+
+        <span class="big" data-target="relief">RELIEF</span>
+        <span class="big" data-target="donation">DONATION</span>
+        <span class="small" data-target="sustainability">SUSTAINABILITY</span>
+        <span class="big" data-target="trust">TRUST</span>
+        <span class="big" data-target="self">SELF-POLICING</span>
+
+        <span class="big" data-target="moral">MORAL VALUES</span>
+        <span class="bigger" data-target="corporation">CORPORATION</span>
+        <span class="big" data-target="conscience">CONSCIENCE</span>
+        <span class="big" data-target="charity">CHARITY</span>
+
+        <span class="small" data-target="success">SUCCESS</span>
+        <span class="big" data-target="strategy">STRATEGY</span>
+        <span class="bigger" data-target="environment">ENVIRONMENT</span>
+        <span class="big" data-target="ethics">ETHICS</span>
+
+        <span class="big" data-target="ecology">ECOLOGY</span>
+        <span class="big" data-target="goals">GOALS</span>
+        <span class="bigger" data-target="organization">ORGANIZATION</span>
+
+      </div>
+
+<!-- CARDS -->
+<div class="cards-section" id="education">
+
+  <h2 style="text-align:center;">CSR</h2>
+
+  <div class="cards-grid">
+
+    <div class="card">
+        <!-- FIRST ROW (visible) -->
+      <img src="assets/icons/csr1.jpeg">
+      <p>Delivering Care on Wheels: Muthoot Snehasraya’s February Outreach</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/icons/csr2.jpeg">
+      <p>Laptop Distribution at Government HSS Thiruvazhiyad, Palakkad</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/icons/csr5.jpg">
+      <p>37 Interactive Flat Panels Installed Under Muthoot Shiksha Jyoti Project</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/icons/csr4.jpg">
+      <p>Excellence Awards for Students</p>
+    </div>
+
+    <!-- EXTRA -->
+    <div class="card extra">
+      <img src="assets/icons/csr3.jpg">
+      <p>Muthoot Finance Supports LPG Blast–Affected Shopkeepers in Punjab</p>
+    </div>
+
+    <div class="card extra">
+      <img src="assets/icons/csr6.jpg">
+      <p>Muthoot Finance Extends CSR Support to Santhom Snehalayam Home for the Aged</p>
+    </div>
+
+    <div class="card extra">
+      <img src="assets/icons/csr7.png">
+      <p>Muthoot Finance Establishes Smart Computer Classroom in Hooghly, West Bengal</p>
+    </div>
+
+    <div class="card extra">
+      <img src="assets/icons/csr8.png">
+      <p>Mumbai Corporate Office Donates 80 kg of Clothes to Old Age Home</p>
+    </div>
+
+  </div>
+
+  <button class="show-more">SHOW MORE</button>
+
+</div>
+
+<div class="cards-section" id="resources">
+   <div class="cards-grid">
+
+    <div class="card">
+        <!-- FIRST ROW (visible) -->
+      <img src="assets/icons/csr1.jpeg">
+      <p>Delivering Care on Wheels: Muthoot Snehasraya’s February Outreach</p>
+    </div>
+    </div> 
+</div>
+
+
+<script>
+document.querySelectorAll(".word-cloud span").forEach(word => {
+  word.addEventListener("click", function () {
+
+    let target = this.getAttribute("data-target");
+
+    // sab sections hide
+    document.querySelectorAll(".cards-section").forEach(sec => {
+      sec.classList.remove("active");
+    });
+
+    // jo click hua wo show
+    let activeSection = document.getElementById(target);
+
+    if (activeSection) {
+      activeSection.classList.add("active");
+
+      activeSection.scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+
+  });
+});
+
+// SHOW MORE (sirf education ke liye)
+document.querySelector(".show-more").addEventListener("click", function () {
+  document.querySelectorAll("#education .extra").forEach(card => {
+    card.style.display = "block";
+  });
+
+  this.style.display = "none";
+});
+</script>
+
+<!-- JS -->
+<script>
+document.querySelectorAll(".word-cloud span").forEach(word => {
+  word.addEventListener("click", function () {
+
+    let target = this.getAttribute("data-target");
+
+    // sab sections hide
+    document.querySelectorAll(".cards-section").forEach(sec => {
+      sec.classList.remove("active");
+    });
+
+    // jo click hua wo show
+    let activeSection = document.getElementById(target);
+
+    if (activeSection) {
+      activeSection.classList.add("active");
+
+      activeSection.scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+
+  });
+});
+
+// SHOW MORE (sirf education ke liye)
+document.querySelector(".show-more").addEventListener("click", function () {
+  document.querySelectorAll("#education .extra").forEach(card => {
+    card.style.display = "block";
+  });
+
+  this.style.display = "none";
+});
+</script>
+</body>
+</html>

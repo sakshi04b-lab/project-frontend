@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teztecch Finance – Demo</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <span>📞 WhatsApp: +91-7558077666</span>
+    <span>Select Language ▾</span>
+</div>
+
+<!-- NAVBAR / HEADER -->
+<header class="navbar">
+
+    <!-- LOGO -->
+    <div class="nav-left">
+        <img src="assets/images/logo1.png" class="logo" alt="Logo">
+        <span class="brand-name">TezTecch Finance</span>
+    </div>
+
+    <!-- MENU -->
+    <nav class="nav-menu">
+        <a href="#">Home</a>
+
+        <a href="services.html">Services</a>
+         <a href="digital-initiative.html">Digital Initiative</a>
+        <a href="#">Contact</a>
+    </nav>
+
+
+
+</header>
+
+<!-- BANNER SLIDER -->
+<section class="slider">
+
+  <img src="assets/images/banner1.jpg" class="slide show">
+  <img src="assets/images/banner2.avif" class="slide">
+  <img src="assets/images/banner3.jpg" class="slide">
+  <img src="assets/images/banner4.avif" class="slide">
+<img src="assets/images/banner5.png" class="slide">
+
+  <div class="dots">
+    <span class="dot active" onclick="setSlide(0)"></span>
+    <span class="dot" onclick="setSlide(1)"></span>
+    <span class="dot" onclick="setSlide(2)"></span>
+    <span class="dot" onclick="setSlide(3)"></span>
+    <span class="dot" onclick="setSlide(4)"></span>
+  </div>
+
+</section>
+<section class="services-section">
+  <h2>Services We Provide</h2>
+
+  <div class="services-wrapper">
+    <button class="nav prev" onclick="servicesSlideLeft()">&#10094;</button>
+
+    <div class="services-slider" id="servicesSlider">
+<a href="gold-flexi.html" class="service-link">
+        <div class="service-card">
+        <img src="assets/icons/gold-flexi.png">
+        <p>GOLD FLEXI CREDIT</p>
+      </div>
+</a> 
+      
+
+      
+      <a href="gold-loan.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/gold1.png">
+        <p>GOLD LOAN</p>
+      </div>
+</a>
+
+<a href="housing-finance.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/home1.png">
+        <p>HOUSING FINANCE</p>
+      </div>
+</a>
+
+<a href="personal-loan.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/personal1.png">
+        <p>PERSONAL LOAN</p>
+      </div>
+</a>
+
+<a href="smallbusiness-loan.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/small1.png">
+        <p>SMALL BUSINESS LOAN</p>
+      </div>
+</a>
+
+<a href="insurance.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/insurance1.png">
+        <p>INSURANCE</p>
+      </div>
+</a>
+
+<a href="sme-loan.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/sme1.png">
+        <p>SME LOAN</p>
+      </div>
+</a>
+
+<a href="corporate.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/corporate1.png">
+        <p>CORPORATE BUSINESS LOAN</p>
+      </div>
+</a>
+
+<a href="vehicle.html" class="service-link">
+ <div class="service-card">
+        <img src="assets/icons/vehicle1.png">
+        <p>VEHICAL LOAN</p>
+      </div>
+</a>
+<a href="mutual-funds.html" class="service-link">
+      <div class="service-card">
+        <img src="assets/icons/mutual1.png">
+        <p>MUTUAL FUNDS</p>
+      </div>
+</a>
+
+    </div>
+
+    <button class="nav next" onclick="servicesSlideRight()">&#10095;</button>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-choose-us">
+    <h2>Why Choose Us?</h2>
+
+    <div class="wc-line">
+
+        <div class="wc-dot active" data-img="assets/images/why1.jpg"
+             data-text="*TezTecch Finance is India’s No. 1 Most Trusted Financial Services Brand for the 8th year in a row (since 2016) by TRA’s Brand Trust Report 2024. With a resolute focus on providing customers with the best services, TezTecch Finance has managed to earn the trust of millions.">
+            <span>India's No.1 most trusted financial services brand.</span>
+              </div>
+
+        <div class="wc-dot" data-img="assets/images/why2.jpg"
+             data-text="We provide personal and business loans secured by gold jewellery, or gold loans to individuals who possess gold but are unable to access formal credit within a reasonable time-frame, or to whom credit may not be available at all to meet unanticipated or other short-term liquidity requirements. Till date, we have served more than 70 crore satisfied customers (including repeat customers) in their times of need.">
+            <span>Trusted by over 70 crore satisfied customers across India.</span>
+        </div>
+
+        <div class="wc-dot" data-img="assets/images/why3.jpg"
+             data-text="*As per Power of Trust TRA Brand Trust Report (2016-2019), we have the largest Gold Loan Portfolio in India among NBFCs. Offering products like gold loans, personal loans, business loans, and more. Our prime concern is to ensure customer satisfaction in all our transactions.
+
+">
+  <span>Largest gold loan portfolio in India.</span>
+        </div>
+
+        <div class="wc-dot" data-img="assets/images/why4.jpg"
+             data-text="Spread across all major states and cities in India, we ensure easy access to all our services. Dedicated to providing our customers with hassle-free financial services, we have become one of the most preferred brands in India.">
+            <span>Large network of 7,500+ branches across India.</span>
+        </div>
+
+        <div class="wc-dot" data-img="assets/images/why5.jpg"
+             data-text="Since its establishment, the company has been dedicated to serving the interests of customers as a top priority. Our journey, which spans 800 years, together with our consistent growth showcase the trust that has been accorded to us by our customers all over the world.">
+            <span>800 years of trusted family business legacy.</span>
+        </div>
+
+        <div class="wc-dot" data-img="assets/images/why6.avif"
+             data-text="India has now entered a revolutionary phase and is standing shoulder to shoulder with global giants; simultaneously, there are abundant and unending growth opportunities in the domestic market as well. The growth rate of the Indian economy is more than 9% today, and while western companies are making a beeline for India to partake of this growth, homegrown firms have a distinct upper hand. It is a fact that we are more familiar with the domestic market than any other international or foreign company and localisation is of great importance in the new business environment.">
+            <span>Leadership vision and management speaks.</span>
+        </div>
+
+    </div>
+
+    <div class="wc-content">
+        <div class="wc-image">
+            <img id="wcImage" src="assets/images/why1.jpg">
+        </div>
+
+        <div class="wc-text">
+            <p id="wcText">
+                India’s No.1 most trusted financial services brand.
+            </p>
+            
+        </div>
+    </div>
+</section>
+
+<!-- ================= GOLD LOAN SCHEMES ================= -->
+<section class="gold-loan-section">
+    <h2>GOLD LOAN SCHEMES</h2>
+
+    <div class="gold-loan-container">
+
+        <!-- LEFT LIST -->
+        <div class="gold-loan-list">
+            <ul>
+                <li class="active">TezTecch ONE PERCENT LOAN (MOL)</li>
+                <li>TezTecch ULTIMATE LOAN (MUL)</li>
+                <li>TezTecch DELIGHT LOAN (MDL)</li>
+                <li>TezTecch MUDRA LOAN (MML)</li>
+                <li>TezTecch ADVANTAGE LOAN (MAL)</li>
+                <li>TezTecch HIGH VALUE PLUS LOAN (MHP)</li>
+                <li>TezTecch HIGH VALUE VALUE LOAN (MHL)</li>
+                <li>TezTecch BIG BUSINESS LOANS (MBS)</li>
+                <li>BEST VALUE SCHEME (BVS)</li>
+                <li>HIGH VALUE RETENTION (HVR)</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT CARDS -->
+        <div class="gold-loan-right">
+      <div class="gold-loan-scroll" id="goldSlider">
+        <div class="gold-loan-cards">
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan1.png">
+                </div>
+                <h3>TezTecch ONE PERCENT LOAN (MOL)</h3>
+                <ul>
+                    <li>Online Gold Loan (OGL) Facility available</li>
+                    <li>Loan Amount ₹1,500 to ₹50,000</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan2.png">
+                </div>
+                <h3>TezTecch ULTIMATE LOAN (MUL)</h3>
+                <ul>
+                    <li>Online Gold Loan (OGL) Facility available</li>
+                    <li>Loan Amount Min ₹1,500</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan3.png">
+                </div>
+                <h3>TezTecch DELIGHT LOAN (MDL)</h3>
+                <ul>
+                    <li>Online Gold Loan (OGL) Facility available</li>
+                    <li>Loan Amount ₹75,000 to ₹5 Crores</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan4.png">
+                </div>
+                <h3>TezTecch MUDRA LOAN (MML)</h3>
+                <ul>
+                    <li>Online Gold Loan (OGL) Facility available</li>
+                    <li>Loan Amount ₹1,500 to ₹1 Lakhs</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan5.png">
+                </div>
+                <h3>TezTecch ADVANTAGE LOAN</h3>
+                <ul>
+                    <li>Online Gold Loan (OGL) Facility available</li>
+                    <li>Offered at branches in South India</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan6.png">
+                </div>
+                <h3>TezTecch HIGH VALUE PLUS LOAN (MHP)</h3>
+                <ul>
+                    <li>Online Gold Loan (OGL) Facility available</li>
+                    <li>Offered at branches in North India</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan5.png">
+                </div>
+                <h3>TezTecch HIGH VALUE LOAN (THL)</h3>
+                <ul>
+                    <li>Online Gold Loan (OGl) facility available</li>
+                    <li>Loan starting from ₹50,000 and no maximum limit</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+           <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan5.png">
+                </div>
+                <h3>TezTecch BIG BUSINESS LOANS</h3>
+                <ul>
+                    <li>Low rates of imterest with maximum LTV</li>
+                    <li>Loan Amount: ₹5 Lakhs to ₹5 crores as per Schemes</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan5.png">
+                </div>
+                <h3>BEST VALUE SCHEME(BVS)</h3>
+                <ul>
+                    <li>Offerd at South India branches only</li>
+                    <li>Loan Amount: ₹75,000 to ₹5 crores</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="loan-card">
+                <div class="loan-icon">
+                    <img src="assets/images/loan5.png">
+                </div>
+                <h3>HIGH VALUE RETENTION(HVR)</h3>
+                <ul>
+                    <li>Offered at South India branches only </li>
+                    <li>Loan Amount: ₹10 Lakhs to ₹5 crores</li>
+                </ul>
+                <a href="#">Learn More</a>
+            </div>
+        </div>
+      </div>
+        </div>
+         <div class="gold-arrows-right">
+    <button onclick="goldUp()">▲</button>
+    <button onclick="goldDown()">▼</button>
+  </div>
+    </div>
+</section>
+
+<!-- ================= GOLD LOAN CALCULATOR ================= -->
+<section class="gold-calculator">
+    <h2>GOLD LOAN Calculator</h2>
+    <p class="sub-text">
+        Calculate your eligibility for a gold loan by Muthoot Finance.
+        <br><span style="color: #d32f2f; font-weight: bold;">Current Gold Rate: <span id="liveGoldRate">Fetching...</span> per gram</span>
+    </p>
+
+    <div class="calculator-wrapper">
+
+        <div class="calculator-image">
+            <img src="assets/images/goldc.webp">
+        </div>
+
+        <div class="calculator-form">
+
+            <div class="form-row">
+                <input type="text" placeholder="Name*" required>
+            </div>
+
+            <div class="form-row">
+                <input type="text" placeholder="Contact No.*" required>
+                <select>
+                    <option>Select State</option>
+                    <option>Maharashtra</option>
+                    <option>Kerala</option>
+                    <option>Tamil Nadu</option>
+                    <option>Karnataka</option>
+                    <option>Andhra Pradesh</option>
+                    <option>Arunachal Pradesh</option> 
+                    <option>Chattisgrah</option>
+                    <option>Delhi</option>
+                    <option>Goa</option>
+                    <option>Gujarat</option>
+                    <option>Haryana</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <input type="number" placeholder="Pin Code*">
+                <select>
+                    <option>Gold Type</option>
+                    <option>With Stone</option>
+                    <option>Solid</option>
+                     <option>Chain</option>
+                </select>
+            </div>
+
+           <div class="form-row">
+    <input type="number" id="goldWeight" placeholder="Weight of Gold (grams)">
+    <input type="number" id="loanAmount" placeholder="Amount you require (INR)">
+</div>
+
+<button class="otp-btn" id="calcBtn" onclick="calculateGoldLoan()">CALCULATE</button>
+
+            <p class="note">
+                #Note:This is an approximate value.The final value depends on the gold valuation done at the branch.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+
+  <section class="news-csr-section">
+
+    <div class="news-csr-container">
+
+        <!-- NEWS -->
+        <div class="news-media">
+            <h2>NEWS & MEDIA</h2>
+
+            <div class="news-grid">
+
+    <!-- BIG -->
+    <a href="news-detail.html" class="news-card big">
+        <div class="img-wrap">
+        <img src="assets/images/news1.jpg" alt="">
+    </div>
+
+    <div class="news-overlay">
+        <p>
+            EXCLUSIVE INTERVIEW OF MR. ALEXANDER GEORGE TezTecch,
+            DEPUTY MANAGING DIRECTOR, THE TezTecch GROUP
+        </p>
+        <button class="news-btn">KNOW MORE</button>
+    </div>
+    </a>
+
+    <!-- RIGHT TOP -->
+    <a href="news-detail.html" class="news-card right-1">
+        <img src="assets/images/new2.jpg" alt="">
+        <div class="news-overlay">
+            <p>
+                MR. ALEXANDER GEORGE TezTecch, JMD OF THE TezTecch GROUP...
+            </p>
+            <span class="news-btn">KNOW MORE</span>
+        </div>
+    </a>
+
+    <!-- RIGHT BOTTOM -->
+    <a href="news-detail.html" class="news-card right-2">
+        <img src="assets/images/new3.jpg" alt="">
+        <div class="news-overlay">
+            <p>
+                TezTecch FINANCE RETAINS INDIA'S #1 MOST TRUSTED FINANCIAL SERVICES BRAND
+            </p>
+            <span class="news-btn">KNOW MORE</span>
+        </div>
+    </a>
+
+</div>
+
+        </div>
+
+        <!-- CSR -->
+        <div class="csr">
+
+    <h2>CSR</h2>
+
+    <div class="csr-wrapper">
+
+        <!-- UP ARROW -->
+        <button class="csr-arrow up" onclick="scrollCSR(-1)">&#9650;</button>
+
+        <!-- SCROLL AREA -->
+        <div class="csr-box" id="csrBox">
+
+            <div class="csr-item">
+                <img src="assets/images/c1.png">
+                <div>
+                    <p>Installation of 20 Solar Street Lights in Bamtapur Chilla...</p>
+                    <a href="#">Know More</a>
+                </div>
+            </div>
+
+            <div class="csr-item">
+                <img src="assets/images/c2.png">
+                <div>
+                    <p>TezTecch Finance Leads the Way in Elephant Conservation...</p>
+                    <a href="#">Know More</a>
+                </div>
+            </div>
+
+            <div class="csr-item">
+                <img src="assets/images/c3.png">
+                <div>
+                    <p>Donation of School Bags to 140 Needy Students in Jalandhar...</p>
+                    <a href="#">Know More</a>
+                </div>
+            </div>
+
+            <div class="csr-item">
+                <img src="assets/images/c4.png">
+                <div>
+                    <p>Handover of scholarship cheques to the meritorious first-year MBBS Students under the TezTecch M. George Higher Education Scholarships 2024 - 25</p>
+                    <a href="#">Know More</a>
+                </div>
+            </div>
+            <div class="csr-item">
+                <img src="assets/images/c5.png">
+                <div>
+                    <p>Individual Social Responsibility (ISR) Initiative: SWACHHATA HI SEVA – Mega Cleanliness Drive 2025 at M.G. George Muthoot Towers, Corporate Office North, New Delhi</p>
+                    <a href="#">Know More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- DOWN ARROW -->
+        <button class="csr-arrow down" onclick="scrollCSR(1)">&#9660;</button>
+
+    </div>
+
+</div>
+
+
+    </div>
+</section>
+<section class="blogs-section">
+    <h2>Our Blogs</h2>
+<div class="blogs-slider-wrapper">
+    <div class="blogs-wrapper" id="blogsWrapper">
+
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog1.png" alt="">
+            <div class="blog-content">
+                <p>PROFESSIONAL TAX: EVERYTHING YOU NEED TO KNOW</p>
+            </div>
+        </a>
+
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog2.png" alt="">
+            <div class="blog-content">
+                <p>WAYS TO IMPROVE YOUR PERSONAL LOAN ELIGIBILITY</p>
+            </div>
+        </a>
+
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog3.png" alt="">
+            <div class="blog-content">
+                <p>WHAT IS SHORT-TERM CAPITAL GAINS (STCG) TAX IN INDIA?</p>
+            </div>
+        </a>
+
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog4.png" alt="">
+            <div class="blog-content">
+                <p>WHAT IS GOLD AURUM? MEANING, SYMBOL (AU), HISTORY & USES</p>
+            </div>
+        </a>
+
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog5.png" alt="">
+            <div class="blog-content">
+                <p>WHAT IS GOLD BULLION AND HOW IS IT PRICED?</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog6.png" alt="">
+            <div class="blog-content">
+                <p>What is Amortization - Definition, Formula, and Importance...</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog7.png" alt="">
+            <div class="blog-content">
+                <p>What is Working Capital Management? | Definition & How to Calculate</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog8.png" alt="">
+            <div class="blog-content">
+                <p>Working Capital Loan- Meaning, Types & Examples</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog9.png" alt="">
+            <div class="blog-content">
+                <p>What is Financial Leverage? Types & Potential Risk Explained...</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog10.png" alt="">
+            <div class="blog-content">
+                <p>What is the Difference Between a Debit Note and a Credit Note?...</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog11.png" alt="">
+            <div class="blog-content">
+                <p>Types of Loans: 8 Different Types You Should Know...</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog12.png" alt="">
+            <div class="blog-content">
+                <p>Can We Buy Gold on EMI in India? Explained...</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog13.png" alt="">
+            <div class="blog-content">
+                <p>Ways to Improve Your Personal Loan Eligibility</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog14.png" alt="">
+            <div class="blog-content">
+                <p>What is Professional Tax? Meaning & Importance</p>
+            </div>
+        </a>
+        <a href="blog-detail.html" class="blog-card">
+            <img src="assets/images/blog15.png" alt="">
+            <div class="blog-content">
+                <p>Financial Leverage Explained: Types, Formulas & Examples</p>
+            </div>
+        </a>
+    </div>
+</div>
+
+    <div class="view-more">
+        <a href="blogs.html">VIEW MORE</a>
+    </div>
+</section>
+<section class="faq-section">
+    <h2>FAQs</h2>
+
+    <div class="faq-card">
+
+        <div class="faq-item active">
+            <button class="faq-question">
+                What services does TezTecch Finance offer?
+                <span class="icon">−</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    As part of our core business, we provide business loans secured by gold jewellery or gold loans.
+                    We primarily cater to individuals who possess gold jewellery but cannot access formal credit
+                    within a reasonable time or for whom credit may not be available at all.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Does The TezTecch Group have international branches?
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes, The TezTecch Group has international operations across several countries including UAE,
+                    USA, and other global markets.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Why should I choose The TezTecch Group?
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    The TezTecch Group is known for trust, transparency, quick service, and a strong legacy
+                    of financial excellence.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What makes TezTecch Finance a reliable brand?
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    With decades of experience, millions of customers, and strong governance,
+                    TezTecch Finance is a trusted leader in gold loans.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Why should I trust TezTecch Finance?
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Transparency, customer-first approach, and consistent service quality make
+                    TezTecch Finance a trusted choice.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- ================= NEWSLETTER ================= -->
+<section>
+<div class="newsletter-container">
+  <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+  
+  <div class="form-box">
+    <input type="email" id="email" placeholder="E-Mail" required>
+    <button onclick="submitEmail()">SUBMIT</button>
+  </div>
+
+  <p id="message" class="message"></p>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+     <div class="footer-col">
+    <h4>SERVICES</h4>
+    <ul>
+        <li><a href="gold-loan.html">Gold Loan</a></li>
+        <li><a href="housing-finance.html">Housing Finance</a></li>
+        <li><a href="personal-loan.html">Personal Loan</a></li>
+        <li><a href="smallbusiness-loan.html">Small Business Loan</a></li>
+        <li><a href="insurance.html">Insurance</a></li>
+        <li><a href="sme-loan.html">SME Loan</a></li>
+        <li><a href="corporate.html">Corporate Business Loan</a></li>
+        <li><a href="vehicle.html">Vehicle Loan</a></li>
+        <li><a href="mutual-funds.html">Mutual Funds</a></li>
+    </ul>
+</div>
+
+        <div class="footer-col">
+            <h4>TOOLS & CALCULATOR</h4>
+            <ul>
+                <li><a href="gold-loan.html">Gold Loan Calculator</a></li>
+                <li><a href="personal-loan.html">Personal Loan Calculator</a></li>
+                <li><a href="mutual-funds.html">Mutual Fund Calculator</a></li>
+                <li><a href="cibil.html">CIBIL Score</a></li>
+            </ul>
+            </div>
+<div class="footer-col">
+             <h4>NEWS</h4>
+            <ul>
+                <li><a href="rating.html">Ratings</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>CUSTOMER SERVICE</h4>
+            <ul>
+                <li>Customer Service</li>
+                <li><a href="notice-to-custoner.html"> Notice to Customer</a></li>
+                </ul>
+        </div>
+       
+
+        <div class="footer-col">
+            <h4>POLICY</h4>
+            <ul>
+                <li><a href="fair.html">Fair Practices Code</a></li>   
+                <li><a href="loan.html">Loan Policy</a></li>
+            </ul>
+            </div>
+
+             <div class="footer-col">
+
+           <h4>CONTACT</h4>
+            <ul>
+                <li>General Queries</li>
+                <li>NCD Queries</li>
+                <li>Branch Locator</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+    <p>FOLLOW US ON</p>
+
+    <div class="social-icons">
+        <a href="#" class="icon facebook">
+            <img src="assets/images/facebook.png" alt="Facebook">
+        </a>
+
+        <a href="#" class="icon twitter">
+            <img src="assets/images/twitter.png" alt="Twitter">
+        </a>
+
+        <a href="#" class="icon youtube">
+            <img src="assets/images/youtube.png" alt="YouTube">
+        </a>
+
+        <a href="#" class="icon instagram">
+            <img src="assets/images/instagram.png" alt="Instagram">
+        </a>
+    </div>
+</div>
+
+
+    <h4 style="margin-top:20px;">DOWNLOAD APP</h4>
+    <img src="assets/images/unnamed.webp" style="width:130px;">
+    <img src="assets/images/google-play.webp" style="width:130px;">
+    <img src="assets/images/app-store.webp" style="width:130px;">
+</div>
+
+<div class="footer-disclaimer">
+    <p>
+        Beware of spam mails sent by fraudsters in the name of TezTecch GROUP/TezTecch FINANCE offering loans in Indian Rupee/Foreign currencies. 
+        TezTecch Finance Ltd Sanctions loans only against pledge of gold ornaments.
+    </p>
+
+    <p>
+        TezTecch FINANCE LTD.<br>
+        Reg Office: Muthoot Finance Limited, NH Bypass, Palarivattom, Kochi - 682028 Kerala, India.<br>
+        ©2024 All Rights Reserved. Privacy Policy.
+    </p>
+</div>
+
+</footer>
+
+
+<script src="assets/js/script.js">
+
+ </script>
+
+                                     
+  <script>
+function scrollCSR(direction) {
+    const box = document.getElementById("csrBox");
+    const scrollAmount = 120;
+
+    box.scrollBy({
+        top: direction * scrollAmount,
+        behavior: "smooth"
+    });
+}
+</script>
+<script>
+const wrapper = document.getElementById("blogsWrapper");
+const cardWidth = 285;   // card + gap
+let position = 0;
+
+function autoSlide() {
+    position -= cardWidth;
+
+    // end pe jaake wapas start
+    if (Math.abs(position) >= wrapper.scrollWidth - wrapper.parentElement.offsetWidth) {
+        position = 0;
+    }
+
+    wrapper.style.transform = `translateX(${position}px)`;
+}
+
+// every 3 seconds
+setInterval(autoSlide, 3000);
+</script>
+<script>
+let slider = setInterval(autoSlide, 3000);
+
+wrapper.addEventListener("mouseenter", () => clearInterval(slider));
+wrapper.addEventListener("mouseleave", () => {
+    slider = setInterval(autoSlide, 3000);
+});
+</script>
+<script>
+document.querySelectorAll(".faq-question").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const item = btn.parentElement;
+
+        document.querySelectorAll(".faq-item").forEach(i => {
+            if (i !== item) {
+                i.classList.remove("active");
+                i.querySelector(".icon").textContent = "+";
+            }
+        });
+
+        item.classList.toggle("active");
+        btn.querySelector(".icon").textContent =
+            item.classList.contains("active") ? "−" : "+";
+    });
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    let index = 0;
+    const slides = document.querySelectorAll(".slide");
+    const dots = document.querySelectorAll(".dot");
+
+    function showSlide(i){
+        slides.forEach(s => s.classList.remove("show"));
+        dots.forEach(d => d.classList.remove("active"));
+
+        slides[i].classList.add("show");
+        dots[i].classList.add("active");
+    }
+
+    function nextSlide(){
+        index++;
+        if(index >= slides.length){
+            index = 0;
+        }
+        showSlide(index);
+    }
+
+    window.setSlide = function(i){
+        index = i;
+        showSlide(index);
+    }
+
+    setInterval(nextSlide, 3000); // ✅ AUTO SLIDER START
+
+});
+</script>
+
+<script>
+const servicesSlider = document.getElementById("servicesSlider");
+
+function servicesSlideLeft(){
+  servicesSlider.scrollBy({
+    left: -300,
+    behavior: "smooth"
+  });
+}
+
+function servicesSlideRight(){
+  servicesSlider.scrollBy({
+    left: 300,
+    behavior: "smooth"
+  });
+}
+</script>
+<script>
+const goldSlider = document.getElementById("goldSlider");
+
+function goldDown(){
+  goldSlider.scrollBy({ top: 320, behavior: "smooth" });
+}
+
+function goldUp(){
+  goldSlider.scrollBy({ top: -320, behavior: "smooth" });
+}
+</script>
+
+<script>
+// Initialize EmailJS
+(function() {
+    emailjs.init("SkxjZOnzlku9U8a0C");
+})();
+
+function submitEmail() {
+  var emailInput = document.getElementById("email");
+  var email = emailInput.value.trim();
+  var message = document.getElementById("message");
+
+  if (email === "") {
+    message.textContent = "Please enter email!";
+    message.className = "message error";
+    return;
+  }
+
+  // Check if already subscribed
+  var storedEmails = JSON.parse(localStorage.getItem("subscribedEmails")) || [];
+  if (storedEmails.includes(email)) {
+    message.textContent = "You are already subscribed!";
+    message.className = "message error";
+    return;
+  }
+
+  message.textContent = "Subscribing...";
+  message.className = "message";
+
+  // EmailJS Parameters
+  var templateParams = {
+    user_email: email,
+    message: "A new user has subscribed to TezTecch Finance newsletter! Email: " + email
+  };
+
+  emailjs.send('service_pj897mq', 'template_8bmnquh', templateParams, 'SkxjZOnzlku9U8a0C')
+    .then(function(response) {
+       // Save to localStorage
+       storedEmails.push(email);
+       localStorage.setItem("subscribedEmails", JSON.stringify(storedEmails));
+       message.textContent = "Thanks for subscribing!";
+       message.className = "message success";
+       emailInput.value = "";
+    }, function(error) {
+       console.error('EmailJS FAILED...', error);
+       message.textContent = "Error: " + (error.text || error.message || JSON.stringify(error));
+       message.className = "message error";
+    });
+}
+</script>
+
+<script>
+let currentIndex = 0;
+
+function slideTestimonial(direction) {
+    const slider = document.getElementById("testimonialSlider");
+    const cards = document.querySelectorAll(".testimonial-card");
+    const cardWidth = cards[0].offsetWidth + 25; // 25 gap
+    const visibleCards = Math.floor(slider.offsetWidth / cardWidth);
+    const maxIndex = cards.length - visibleCards;
+
+    currentIndex += direction;
+
+    if (currentIndex < 0) {
+        currentIndex = 0;
+    }
+
+    if (currentIndex > maxIndex) {
+        currentIndex = maxIndex;
+    }
+
+    slider.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+    slider.style.transition = "0.5s ease";
+}
+</script>
+
+                                    </body> 
+                                    </html>

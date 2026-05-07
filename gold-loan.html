@@ -1,0 +1,1828 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gold Loan | TezTecch Finance</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assets/css/gold-loan.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        Home &nbsp;›&nbsp; Gold Loan
+    </div>
+
+    <!-- Banner -->
+    <section class="gold-loan-banner">
+
+        <!-- Left -->
+        <div class="banner-left">
+            <img src="assets/servicesimages/bannergold.png" alt="Gold Loan Banner" class="banner-image">
+        </div>
+
+
+        <!-- Right -->
+        <div class="banner-right">
+            <div class="enquiry-box">
+                <h3>ENQUIRE NOW!</h3>
+
+                <input type="text" placeholder="Name*">
+                <input type="text" placeholder="Phone No.*">
+                <input type="email" placeholder="Email*">
+
+                <div class="form-row">
+                    <input type="text" placeholder="Pincode*">
+                    <select>
+                        <option>Gold Loan</option>
+                    </select>
+                </div>
+
+                <button>GENERATE OTP</button>
+            </div>
+        </div>
+
+    </section>
+    <section class="gold-loan-content">
+
+        <h1 class="page-title">GOLD LOAN</h1>
+
+        <!-- Tabs -->
+        <div class="gold-tabs">
+            <a>Calculator</a>
+            <a>Gold Loan Per Gram</a>
+            <a>Schemes</a>
+            <a>Interest Rate</a>
+            <a>Eligibility</a>
+            <a>Jewel Loan</a>
+            <a>Process</a>
+            <a>Gold Loan At Home</a>
+            <a>Gold Rate Today</a>
+        </div>
+
+        <hr>
+
+        <!-- Description -->
+        <div class="gold-description">
+            <p>
+                A gold loan or a loan against gold is a secured loan that customers can avail from Muthoot Finance in
+                lieu of gold ornaments like gold jewellery. It is the easiest way to fulfill your financial needs and
+                proves to be a sensible alternative to availing loans from banking channels.
+            </p>
+
+            <p>
+                When it comes to taking an instant gold loan by Muthoot Finance, you are ensured of complete customer
+                satisfaction. With quick loan disbursals and attractive rates of interests, Muthoot Finance offers
+                complete ease along with an exemplary experience. Numerous people on the lookout for gold loan providers
+                put their faith in us as we have the largest gold loan portfolio in the country.
+            </p>
+
+            <p>
+                We are offering best gold loans in India starting from as low as Rs. 5,000 up to a maximum of Rs. 5
+                crores. So, when you search for ‘gold loan near me’, we want you to think of us. We provide the best
+                gold loan in India at the lowest interest rates to help fulfil a diverse variety of needs.
+            </p>
+
+            <p>
+                Our instant Gold Loan@Home service allows you to get a loan on gold at the comfort of your home in 3
+                easy steps- Request for a gold loan, get the gold valued at home and get money instantly in your bank
+                account.
+            </p>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="gold-features">
+
+            <div class="feature-card">
+                <img src="assets/servicesimages/quick.png">
+                <p>Quick<br>Loan Disbursal</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="assets/servicesimages/minimum.png">
+                <p>Minimum Loan Amount of ₹500<br>with No Max Limit</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="assets/servicesimages/document.png">
+                <p>Minimal<br>Documentation</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="assets/servicesimages/payment.png">
+                <p>Pre and Part Payment<br>Options</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= GOLD LOAN CALCULATOR ================= -->
+    <section class="gold-calculator">
+        <h2>GOLD LOAN Calculator</h2>
+        <p class="sub-text">
+            Calculate your eligibility for a gold loan by Muthoot Finance.
+            <br><span style="color: #d32f2f; font-weight: bold;">Current Gold Rate: <span
+                    id="liveGoldRate">Fetching...</span> per gram</span>
+        </p>
+
+        <div class="calculator-wrapper">
+
+            <div class="calculator-image">
+                <img src="assets/images/goldc.webp">
+            </div>
+
+            <div class="calculator-form">
+
+                <div class="form-row">
+                    <input type="text" placeholder="Name*" required>
+                    <input type="email" placeholder="Email ID*" required>
+                </div>
+
+                <div class="form-row">
+                    <input type="text" placeholder="Contact No.*" required>
+                    <select>
+                        <option>Select State</option>
+                        <option>Maharashtra</option>
+                        <option>Kerala</option>
+                        <option>Tamil Nadu</option>
+                        <option>Karnataka</option>
+                        <option>Andhra Pradesh</option>
+                        <option>Arunachal Pradesh</option>
+                        <option>Chattisgrah</option>
+                        <option>Delhi</option>
+                        <option>Goa</option>
+                        <option>Gujarat</option>
+                        <option>Haryana</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <input type="number" placeholder="Pin Code*">
+                    <select>
+                        <option>Gold Type</option>
+                        <option>With Stone</option>
+                        <option>Solid</option>
+                        <option>Chain</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <input type="number" id="goldWeight" placeholder="Weight of Gold (grams)">
+                    <input type="number" id="loanAmount" placeholder="Amount you require (INR)">
+                </div>
+
+                <button class="otp-btn" onclick="calculateGoldLoan()">CALCULATE</button>
+
+                <p class="note">
+                    #Note: This is an approximate value. The final value depends on the gold valuation done at the
+                    branch.
+                </p>
+
+            </div>
+        </div>
+    </section>
+    <!-- ================= GOLD LOAN SCHEMES ================= -->
+    <section class="gold-loan-section">
+        <h2>GOLD LOAN SCHEMES</h2>
+
+        <div class="gold-loan-container">
+
+            <!-- LEFT LIST -->
+            <div class="gold-loan-list">
+                <ul>
+                    <li class="active">TezTecch ONE PERCENT LOAN (MOL)</li>
+                    <li>TezTecch ULTIMATE LOAN (MUL)</li>
+                    <li>TezTecch DELIGHT LOAN (MDL)</li>
+                    <li>TezTecch MUDRA LOAN (MML)</li>
+                    <li>TezTecch ADVANTAGE LOAN (MAL)</li>
+                    <li>TezTecch HIGH VALUE PLUS LOAN (MHP)</li>
+                    <li>TezTecch HIGH VALUE VALUE LOAN (MHL)</li>
+                    <li>TezTecch BIG BUSINESS LOANS (MBS)</li>
+                    <li>BEST VALUE SCHEME (BVS)</li>
+                    <li>HIGH VALUE RETENTION (HVR)</li>
+                </ul>
+            </div>
+
+            <!-- RIGHT CARDS -->
+            <div class="gold-loan-cards">
+
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <img src="assets/images/loan1.png">
+                    </div>
+                    <h3>TezTecch ONE PERCENT LOAN (MOL)</h3>
+                    <ul>
+                        <li>Online Gold Loan (OGL) Facility available</li>
+                        <li>Loan Amount ₹1,500 to ₹50,000</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <img src="assets/images/loan2.png">
+                    </div>
+                    <h3>TezTecch ULTIMATE LOAN (MUL)</h3>
+                    <ul>
+                        <li>Online Gold Loan (OGL) Facility available</li>
+                        <li>Loan Amount Min ₹1,500</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <img src="assets/images/loan3.png">
+                    </div>
+                    <h3>TezTecch DELIGHT LOAN (MDL)</h3>
+                    <ul>
+                        <li>Online Gold Loan (OGL) Facility available</li>
+                        <li>Loan Amount ₹75,000 to ₹5 Crores</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <img src="assets/images/loan4.png">
+                    </div>
+                    <h3>TezTecch MUDRA LOAN (MML)</h3>
+                    <ul>
+                        <li>Online Gold Loan (OGL) Facility available</li>
+                        <li>Loan Amount ₹1,500 to ₹1 Lakhs</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <img src="assets/images/loan5.png">
+                    </div>
+                    <h3>TezTecch ADVANTAGE LOAN</h3>
+                    <ul>
+                        <li>Online Gold Loan (OGL) Facility available</li>
+                        <li>Offered at branches in South India</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="loan-card">
+                    <div class="loan-icon">
+                        <img src="assets/images/loan6.png">
+                    </div>
+                    <h3>TezTecch HIGH VALUE PLUS LOAN (MHP)</h3>
+                    <ul>
+                        <li>Online Gold Loan (OGL) Facility available</li>
+                        <li>Offered at branches in North India</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA SECTION ================= -->
+    <section class="gold-cta">
+
+        <div class="cta-box">
+
+            <!-- LEFT -->
+            <div class="cta-item">
+                <div class="cta-icon">
+                    <img src="assets/images/download.svg" alt="">
+                </div>
+                <div class="cta-text">
+                    <h3>GOLD LOAN SCHEMES</h3>
+                    <p>
+                        Avail the best interest rates and quick<br>
+                        loan disbursals with TezTecch Finance.
+                    </p>
+                </div>
+                <a href="#" class="cta-btn">GET MORE DETAILS</a>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="cta-item">
+                <div class="cta-icon">
+                    <img src="assets/images/download.svg" alt="">
+                </div>
+                <div class="cta-text">
+                    <h3>DOWNLOAD BROCHURE</h3>
+                    <p>
+                        Begin your gold loan journey with<br>
+                        TezTecch Finance today!
+                    </p>
+                </div>
+                <a href="#" class="cta-btn">DOWNLOAD</a>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= SERVICE CHARGES ================= -->
+    <section class="service-charges">
+
+        <h2>Service Charges Relating To Gold Loan</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>SL No.</th>
+                        <th>Type of Charges</th>
+                        <th>Corporate</th>
+                        <th>Rate of charges applicable</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Service charges - Fresh loan - Rate applicable on loan amount (IPL)</td>
+                        <td>Southern Branches</td>
+                        <td>IPL (1%) (For 12 months period only)</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Service charges - Fresh loan - Rate applicable per account (ZIL/ZIP)</td>
+                        <td>ALL</td>
+                        <td>ZIL/ZIP - Rs.50/loan</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Service charges on fresh loan under MEI scheme</td>
+                        <td>ALL</td>
+                        <td>0.60% of loan amount</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Top-up services charges - Rate applicable on enhanced amount</td>
+                        <td>ALL</td>
+                        <td>2% of enhanced amount (For GL schemes having 1st slab ROI &lt;15% with rebate facility)</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Security charges - Fresh loan</td>
+                        <td>Rest of India</td>
+                        <td>0.15% of loan amount - Minimum Rs.100/- and Maximum Rs.1,000/-</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>Token charges- (For schemes except given in Sl no.1, 2, 10 & 11</td>
+                        <td>Southern Branches</td>
+                        <td>Loan up to Rs.1,00,000/- --> Rs.20/-<br>
+                            Above Rs.1,00,000/- --> Rs.100/- Where 1st slab interest rate is<br>
+                            13% after rebate, other cases Rs.50/-</td>
+
+                    </tr>
+
+                    <tr>
+                        <td>7</td>
+                        <td>SMS charges</td>
+                        <td>ALL</td>
+                        <td>Rs.5/per quarter at the time of closure or renewal</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Notice Charges <br>
+                            (Applicable for loans <br>
+                            under all schemes)</td>
+                        <td>Rest of India</td>
+                        <td>3 ordinary notice Rs.30/each and 4th notice-<br>
+                            RegisteredRs.100/- Auction Notice charges Rs.120/-</td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>Token lost charges <br>
+                            (Applicable for loans <br>
+                            under all schemes)</td>
+                        <td>ALL</td>
+                        <td>Rs.25/-(in addition to cost of stamp paper <br>
+                            applicable)</td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>Safe Custody Charges</td>
+                        <td>ALL</td>
+                        <td>Rs.5/per gram per month, payable at the time of <br>
+                            closure or renewal</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Stamp duty levied by <br>
+                            State Governments</td>
+                        <td>States:- Karnataka , Andhra<br>
+                            and Rajasthan</td>
+                        <td>Actuals where ever applicable</td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td>GCS</td>
+                        <td>Southern Branches</td>
+                        <td>1.Rs.999/- per 6 months (in case the limit is not used <br>
+                            over a period of 6 months)<br>
+
+                            2.If the transaction is through branches then Rs.99/-<br>
+                            per transaction</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>GCS</td>
+                        <td>Rest of India</td>
+                        <td>11.Rs.999/- per 6 months (in case the limit is not used <br>
+                            over a period of 6 months)<br>
+
+                            2.Part release charges of Rs.499/- per transaction<br>
+
+                            3.If the transaction is through branches then Rs.99/- <br>
+                            per transaction</td>
+                    </tr>
+
+                    <tr>
+                        <td>14</td>
+                        <td>Loan @ Home charges</td>
+                        <td>ALL</td>
+                        <td>Upto Rs.500/- for loan @ home services</td>
+                    </tr>
+
+                    <tr>
+                        <td>15</td>
+                        <td>Door to Door collection <br>
+                            charges (Follow up for <br>
+                            interest / loan recovery)</td>
+                        <td>Southern Branches</td>
+                        <td>Rs.150/- plus GST per customer for recovery made <br>
+                            through customer follow up visits</td>
+                    </tr>
+
+
+                </tbody>
+            </table>
+        </div>
+        <!-- DOWNLOAD PDF BUTTON -->
+        <div class="download-pdf-wrap">
+            <a href="#" class="download-pdf-btn">DOWNLOAD PDF</a>
+        </div>
+
+
+    </section>
+    <!-- ================= GOLD LOAN INFO TABS ================= -->
+    <section class="gold-info-tabs">
+
+        <!-- TAB BUTTONS -->
+        <div class="tabs-header">
+            <button class="tab-btn active" onclick="openGoldTab('info', this)">
+                GOLD LOAN INFO
+            </button>
+            <button class="tab-btn" onclick="openGoldTab('invest', this)">
+                INVEST IN GOLD LOAN
+            </button>
+        </div>
+
+
+        <div class="tab-content">
+
+            <!-- GOLD LOAN INFO -->
+            <div class="tab-panel active" id="info">
+
+                <h2>What is a Gold Loan?</h2>
+
+                <p>
+                    Gold loan as the name suggests is a financing option that allows you to obtain funds against your
+                    gold ornaments. In India, the concept of borrowing money by pledging gold is centuries old. But over
+                    the years, the process has become more streamlined, and traditional moneylenders/pawnbrokers have
+                    been replaced by authorised lending institutions.
+                </p>
+
+                <p>
+                    In this type of loan, you can obtain a certain percentage of the total value of your gold ornaments.
+                    In return, You need to pay interest that is calculated based on a pre-decided rate. The loan amount
+                    you can avail is influenced by various factors, such as the purity of gold in karats and the gold
+                    rate today in the market.
+
+                <p>
+                    This loan can also be repaid in small monthly instalments, and once the complete payment is done
+                    (principal amount + interest), you can claim your gold ornaments back. Unlike other popular loans,
+                    online gold loans do not come with any kind of restriction in terms of fund usage. You can use the
+                    obtained funds for any purpose you want.
+                </p>
+
+                <p>
+                    Muthoot Finance has the reputation of being one of the renowned and most trusted gold loan providers
+                    in India. If you wish to avail an online gold loan, check your loan on gold eligibility and reach
+                    out to us to start the application process. Or, you can also visit your nearest Muthoot Finance
+                    branch for more details.
+                </p>
+                <h2>Features of Gold Loan</h2>
+                <p>
+                    Every individual has certain phases in life where the need for some financial aid arises. From
+                    educational expenses to business expansion, medical emergencies to unexpected travel, the reason
+                    could be anything. In such situations, obtaining a loan against gold is the easiest and fastest way
+                    to arrange the required amount of money. One can pledge his/her gold ornaments to get access to
+                    funds and claim them back after repaying the loan.
+                </p>
+                <ul class="features-list">
+                    <li class="black-text">Gold Loan Lower Interest Rates</li>
+                    <li>Simplified Application Procedure</li>
+                    <li>Flexible Eligibility Criteria</li>
+                    <li>Quick Loan Disbursal</li>
+                    <li>No Restriction on Fund Usage</li>
+                    <li>Complete Ornament Safety</li>
+                    <li>Minimal Documentation</li>
+                    <li>Easy Repayment</li>
+                </ul>
+
+
+            </div>
+            <!-- INVEST IN GOLD LOAN -->
+            <div class="tab-panel" id="invest">
+
+                <h2>Why Invest in Gold Loan?</h2>
+
+                <p>
+                    Here are a few reasons why gold loans are a preferred financing option:
+                </p>
+
+                <ul class="features-list">
+                    <li>Gold loans are available at highly competitive interest rates, and the application procedure is
+                        also very simple.</li>
+                    <li>Since your pledged gold ornaments act as collateral, these loans do not require complex
+                        documentation.</li>
+                    <li>The loan approval is very quick, which makes gold loans a suitable choice for emergency
+                        situations.</li>
+                    <li>These loans not only allow you to choose a tenure as per your convenience but also come with
+                        flexible repayment options as well.</li>
+                </ul>
+                <p>
+                    At Muthoot Finance, you can avail the best interest rates when you avail an instant gold loan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= SLIDER GOLD LOAN CALCULATOR ================= -->
+    <section class="gold-slider-calculator">
+
+        <h2>Calculator for Gold Loan</h2>
+        <p class="sub-text">
+            You can calculate your eligibility for availing a gold loan by Muthoot Finance by using the online gold loan
+            calculator. All you are required to do is enter details such as name, email-id, contact number, gold type,
+            the amount you require, and few other details.
+
+        <div class="slider-box">
+
+            <h3>GOLD LOAN CALCULATOR</h3>
+
+            <select class="scheme-select">
+                <option>Select Scheme</option>
+                <option>TezTecch One Percent Loan</option>
+                <option>TezTecch Ultimate Loan</option>
+                <option>TezTecch Delight Loan</option>
+                <option>TezTecch Hight Value Loan Plus(THP)</option>
+                <option>TezTecch Advantage Loan</option>
+                <option>TezTecch Super Loan (TSL)</option>
+                <option>TezTecch High Value Loan (THL)</option>
+                <option>High Networth Individual(HNI)</option>
+            </select>
+
+            <div class="slider-inner">
+
+                <!-- LEFT -->
+                <div class="slider-left">
+                    <img src="assets/images/goldc.webp" alt="Gold Loan">
+                    <h4>Loan Tenure</h4>
+                    <div class="tenure-value" id="tenureMonths">12</div>
+                    <span>Months</span>
+                </div>
+                <!-- NOTE + CHECK STATUS (INSIDE GREEN BOX) -->
+                <div class="calc-bottom-cta">
+
+                    <p class="calc-note">
+                        These are the estimated values and are directional, please<br> contact us or visit our nearest
+                        branch for more details.
+                    </p>
+
+                    <div class="calc-status">
+                        <span>Check status of your Gold Loan</span>
+                        <a href="#" class="calc-check-btn">CHECK NOW</a>
+                    </div>
+
+                </div>
+
+
+
+                <!-- RIGHT -->
+                <div class="slider-right">
+
+                    <!-- Loan Amount -->
+                    <div class="slider-group">
+                        <label>Loan Amount</label>
+                        <div class="bubble" id="amountBubble">₹30000</div>
+
+                        <input type="range" min="5000" max="500000" value="30000" id="loanAmount">
+
+                        <div class="range-text">
+                            <span>₹5,000</span>
+                            <span>₹5,00,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Loan Tenure -->
+                    <div class="slider-group">
+                        <label>Loan Tenure</label>
+                        <div class="bubble" id="tenureBubble">365 Days</div>
+
+                        <input type="range" min="30" max="365" value="365" id="loanTenure">
+
+                        <div class="range-text">
+                            <span>30 Days</span>
+                            <span>365 Days</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- ================= REFER & ASK SECTION ================= -->
+    <section class="refer-ask-section">
+
+        <!-- REFER A FRIEND -->
+        <div class="refer-card">
+            <h4>REFER A FRIEND<span>*</span></h4>
+            <p>
+                Refer a friend & get a Chance to<br>
+                win exciting prizes
+            </p>
+
+            <a href="#" class="refer-btn">REFER NOW</a>
+            <small>*T&amp;C apply</small>
+
+            <img src="assets/images/gift-box.jpeg" alt="Gift Box" class="refer-img">
+        </div>
+
+        <!-- ASK AN EXPERT -->
+        <div class="expert-card">
+            <h4>ASK AN EXPERT</h4>
+
+            <p><strong>NORTH, EAST & WEST INDIA TOLL-FREE NO.:</strong><br>
+                1800 313 1212</p>
+
+            <p><strong>SOUTH INDIA CALL CENTER NO.:</strong><br>
+                99469 01212<br>
+                <span>(Mon-Sat, 9:30 AM to 6 PM)</span>
+            </p>
+
+            <p><strong>WRITE TO US:</strong><br>
+                mails@muthootgroup.com</p>
+
+            <p><strong>BRANCH TIMINGS:</strong><br>
+                Mon-Sat, 9:30 AM to 6 PM</p>
+
+            <img src="assets/images/expert.png" alt="Expert" class="expert-img">
+        </div>
+
+    </section>
+    <!-- ================= WHY AVAIL GOLD LOAN ================= -->
+    <section class="why-gold-loan">
+
+        <h2>Why Avail A Gold Loan From TezTecch Finance?</h2>
+
+        <p>
+            India's No. 1 Most Trusted Financial Services Brand by Power of Trust, TRA's Brand Trust Report for 6 years
+            since 2016.
+            It is widely trusted for availing the best gold loan in India.
+        </p>
+
+        <p>
+            TezTecch Finance is a company that provides the best gold loan at lowest interest rates.
+            It also offers different loan against gold schemes that you can choose as per your requirement.
+        </p>
+
+        <p>
+            TezTecch Finance is regarded as the most popular gold loan providers in India,
+            so expect utmost ease and transparency when you avail a gold loan from us.
+        </p>
+
+        <p>
+            At TezTecch Finance, we are well aware of the customer’s sentiment attached with the ornaments.
+            Thus, we have put in place specialized safe rooms as well as CCTV cameras for round-the-clock surveillance.
+        </p>
+
+    </section>
+
+
+    <!-- ================= TESTIMONIAL SECTION ================= -->
+    <section class="testimonials">
+
+        <h2>WHAT OUR CUSTOMERS HAVE TO SAY</h2>
+
+        <div class="testimonial-wrapper">
+
+            <!-- LEFT ARROW -->
+            <button class="arrow left" id="prevBtn">&#10094;</button>
+            <!-- VIEWPORT -->
+            <div class="testimonial-viewport">
+                <div class="testimonial-track">
+
+
+                    <!-- TEXT CARD -->
+                    <div class="testimonial-card text">
+                        <p>
+                            If you are looking for a gold loan, I would 100% suggest that you visit Muthoot Finance.
+                            They have a lot of schemes that you can choose from,based on your requirements and the
+                            process to avail the loan is very simple.
+                        </p>
+                        <h4>Sunil B</h4>
+                    </div>
+
+                    <!-- TEXT CARD -->
+                    <div class="testimonial-card text">
+                        <p>
+                            I was searching for a gold loan near me and that is when a lot of people suggested me to go
+                            for TezTecch Finance. It is counted amongst the most popular gold loan provider in India so
+                            it was a logical choice as well. I got the exact amount that I needed and I am gland I
+                            choose them.
+                            A thing that I liked the most about is that they provide pre and part payment options.
+                        </p>
+                        <h4>Megha Patil</h4>
+                    </div>
+                    <!-- TEXT CARD -->
+                    <div class="testimonial-card text">
+                        <p>
+                            I chose to a avail a gold loan from TezTecch Finance as it is one of the most trusted gold
+                            loan providers and I had only heard good things about availing a gold loan from here is
+                            thing about availing a gold loan from here is that you are offered diifferent benefits such
+                            as quick loan disbursal,minimum documentation,etc.
+                            Taking a gold loan from the company is really easy. They have quite a simple process for
+                            availing a gold loan.
+                        </p>
+                        <h4>Sneha Singh</h4>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- RIGHT ARROW -->
+            <button class="arrow right" id="nextBtn">&#10095;</button>
+
+            <!-- ELEPHANT ICON -->
+            <img src="assets/images/elephant.png" class="elephant-icon">
+
+        </div>
+
+    </section>
+    <section class="gold-faqs">
+        <h2>Gold Loan FAQs</h2>
+
+        <div class="faq-box">
+
+            <div class="faq-item active">
+                <div class="faq-question">
+                    What are the benefits of taking a Gold Loan from Muthoot Finance Ltd.?
+                    <span class="faq-icon">−</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Let’s take a close look at the advantages of availing a gold loan from
+                        Muthoot Finance, the company that offers the best gold loan in India
+                    </p>
+
+                    <ul>
+                        <li>Fast loan disbursal</li>
+                        <li>Customer oriented services</li>
+                        <li>Minimal documentation</li>
+                        <li>In-house gold evaluation</li>
+                        <li>Minimum loan amount of ₹1500 and no maximum limit</li>
+                        <li>Pre-payment option with no penalty</li>
+                        <li>Strong rooms for safe custody of gold ornaments</li>
+                        <li>Prompt customer service</li>
+                    </ul>
+
+                    <p class="suggested">
+                        <strong>Suggested Read:</strong>
+                        <a href="#">7 Reasons Why Gold Loans Are the Budget-Friendly Choice</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Who is eligible to avail a Gold Loan from Muthoot Finance?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Any Indian citizen above 18 years of age owning gold ornaments can
+                        avail a gold loan, subject to terms and conditions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the repayment tenure for a gold loan?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Gold loan tenure can range from a few months up to 12 months or more,
+                        depending on the chosen scheme.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the minimum/maximum tenure of the gold loan from Muthoot Finance?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        There is no minimum tenure of gold loan. However interest is charged for minimum period of 7/15
+                        days depending upon the gold loan scheme chosen.
+
+                        The maximum tenure is 12 months.
+
+                        Suggested Read: Choosing the Right Tenure for Your Gold Loan
+                    </p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    What type of gold can I pledge to avail the gold loan from Muthoot Finance?
+                    <span class="faq-icon">+</span>
+
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        You can pledge any type of gold ornaments/gold jewellery with us. This includes items like
+                        rings, necklaces, watches, bracelets, 'Kardahs,' pendants, 'Polki' sets, and more. You can
+                        always consult our executives at your nearest Muthoot Finance branch for the exhaustive list.
+                    </p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    How can I repay my loan at Muthoot Finance? What different options are available for the repayment?
+                    <span class="faq-icon">+</span>
+
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        You can repay your loan on gold at any of our branches by cheque, cash, or debit cards (please
+                        note that demand drafts and credit cards are not accepted). You can even repay your loan against
+                        gold online by using iMuthoot mobile application or Online Webpay facility. To visit our Online
+                        Webpay facility, click here.
+                    </p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Where do I repay my loan from Muthoot Finance? Can partial repayment be made towards the gold loan?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        The loan can be repaid at any Muthoot Finance branch, no matter the location. The CBS system of
+                        Muthoot Finance is implemented in every branch and lets customers repay their loan at any
+                        particular branch. But, it is important to note that the final collection of the gold needs to
+                        be done from the initial branch where it was pledged.
+                    </p>
+                    <p>
+                        As for partial repayment, you can pay that along with interest at any of our branches or online
+                        on our website.
+                    </p>
+                    <p>
+                        For instance, if a person has a gold loan of ₹1,00,000.00 for a period of 3 months. The person
+                        may come on the 20th day from the loan’s start and pay 20 days interest and an additional
+                        ₹10,000.00 (part payment). Then, this additional amount will be fully adjusted from the
+                        principal amount and from the 21st day the interest will be charged on ₹90,000.00.
+                    </p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    How and when can I get back the pledged gold jewellery/ornaments from Muthoot Finance?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        You will receive back the gold which you pledge with Muthoot Finance after you repay the loan
+                        and the complete amount. If you fail to repay the loan, then Muthoot Finance Ltd will
+                        reluctantly auction off the same. The borrowers will receive periodical reminders for payment of
+                        overdue interest and after the tenure of the loan, a final Notice before the auction.
+                    </p>
+                    <p>
+                        Another important thing to know about the gold loan offered by us is that the pledged gold is
+                        required to be collected from the branch where it was initially pledged as well as stored.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the minimum limit on Muthoot Finance gold loan?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        The minimum amount of the gold loan range by Muthoot Finance is ₹1500.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Is my Gold jewellery/ornaments safe with Muthoot Finance Ltd.?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        At Muthoot Finance, we are well aware of the customer’s sentiment attached to the ornaments.
+                        Thus, we have put in place specialized safe rooms as well as CCTV cameras for the purpose of
+                        round-the-clock surveillance in our every branch. We enter the gold items pledged with Muthoot
+                        Finance Ltd. into our systems and every submission is locked away in a packaging that is
+                        tamper-proof.
+                    </p>
+                    <p>
+                        So, you can remain worry free and avail a gold loan in an easy process from Muthoot Finance.
+
+                        Suggested Read: Why Are Gold Loans India's Safest Option?
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the maximum limit on the Muthoot Finance gold loan?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        There is no maximum limit on the Muthoot Finance gold loan.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How can I apply for a Gold Loan with Muthoot Finance Ltd.?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        If you wish to apply for a gold loan with us, you can visit any of our branches and talk to a
+                        customer care executive. The executive will assist you in filling out a KYC form for Gold Loan
+                        and provide you guidance for the process that follows.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    I need some more information, how can I contact Muthoot Finance Ltd.?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        You can click here for contact us page or call at 1800 313 1212. You can also voice any concerns
+                        that you may have on our Twitter handle and Facebook page.
+                    </p>
+                    <p>
+                        With us, you can rest assured that only excellent services will be offered. Muthoot Finance
+                        offers the best gold loans at lowest interest rates.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can gold loan be prepaid or foreclosed? Are there any prepayment charges?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        You can pay the loan amount before the completion of your loan tenure by paying the interest,
+                        without having to pay any foreclosure charges or prepayment penalties.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How do you ensure the safety of the gold I pledge?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Muthoot Finance understands the emotional attachment that customers have to their jewellery. As
+                        a result, we have installed specialised safe rooms as well as CCTV cameras in each of our
+                        branches for round-the-clock surveillance. We enter the gold goods committed with Muthoot
+                        Finance Ltd. into our systems, and each submission is stored in tamper-proof packaging. Hence,
+                        you may relax and get a gold loan from Muthoot Finance in a simple method.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Is it mandatory to have a co-applicant when applying for a Muthoot Finance Loan Against Gold?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        No, a co-applicant is not required in order to obtain the Muthoot Finance gold loan. In order to
+                        proceed with the registration, you must give all of the basic information for the gold loan as
+                        specified by the company's terms and conditions. This comprises declarations and commitments
+                        made by the borrower and confirmed by him, as well as any additional papers requested by the
+                        organisation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What happens if I fail to repay my gold loan on time?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        If an individual fails to repay the loan on time, the lender typically initiates a grace period
+                        for repaying the loan. If the loan remains outstanding beyond this period, the lender may charge
+                        additional penalties or interest. In rare prolonged non-payment cases, the lender can auction
+                        the gold pledged to recover the outstanding balance. It is essential to communicate with the
+                        lender and discuss options, such as loan restructuring or extension, to avoid default or
+                        potential loss of the pledged gold.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the loan-to-value (LTV) ratio for gold loans?
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        The loan-to-value ratio for gold loans varies from lender to lender and depends on prevailing
+                        market conditions. It typically ranges from 70% to 90%. The LTV ratio indicates the percentage
+                        of the market value of the pledged gold that the lender is willing to loan. Most lenders may
+                        adjust this ratio based on specific factors, such as the purity of the gold, risk assessment,
+                        and the loan amount. Always check with the lender for their particular LTV policies.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How does a gold loan affect my credit score?
+
+
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Taking a gold loan directly does not instantly impact your credit score, as it is a secured loan
+                        where your gold serves as collateral. The lender does not report repayment behaviour to credit
+                        bureaus unless there is a default in the repayment of the loan amount. Paying the loan on time
+                        can severely affect your credit score as it reflects negatively on your credit history.
+                        Responsible repayment of gold loans can help you improve your credit score by demonstrating good
+                        financial management.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can I renew my gold loan after the tenure ends?
+
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Yes. A borrower can renew their gold loan after the initial tenure ends under particular
+                        conditions. Renewal typically involves paying off the outstanding principal balance and accruing
+                        interest, after which you can extend the loan with the same pledged gold as collateral. Lenders
+                        may reassess the gold’s value and adjust terms and conditions based on the prevailing market
+                        conditions. It allows you to continue using the same collateral for liquidity without needing to
+                        pledge new assets.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What are the tax implications of taking a gold loan?
+
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        Taking a gold loan does not have direct income tax implications since it is a loan against a
+                        physical asset, gold. Interest paid on the loan is not eligible for tax deductions under
+                        standard income tax protocols. However, if you sell the gold to repay the loan and generate a
+                        profit, you may be subject to capital gains tax depending on the holding period and applicable
+                        tax laws. Consult with a tax advisor as a necessary step for specific guidance tailored to your
+                        situation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the difference between an overdraft gold loan and a regular gold loan?
+
+                    <span class="faq-icon">+</span>
+                </div>
+
+                <div class="faq-answer">
+                    <p>
+                        An overdraft gold loan functions like a regular credit line where you can withdraw funds up to a
+                        pre-approved amount against your pledged gold. Interest is charged only on the amount you
+                        withdraw and for its utilised duration. On the other hand, a regular gold loan provides a lump
+                        sum amount based on the value of the pledged gold, with fixed repayment periods and interest
+                        calculated on the entire loan amount.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= OUR PARTNERS ================= -->
+    <section class="partners-section">
+
+        <h2>Our Partners</h2>
+
+        <div class="partners-wrapper">
+
+            <!-- LEFT ARROW -->
+            <button class="partner-arrow left" id="partnerPrev">&#10094;</button>
+
+            <!-- VIEWPORT -->
+            <div class="partners-viewport">
+                <div class="partners-track">
+
+                    <div class="partner-item">
+                        <img src="assets/images/olyv.png" alt="Olyy">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/loantap.png" alt="LoanTap">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/afs.png" alt="Avira Finserv">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/googlepay.png" alt="Google Pay">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/finance.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/tolife.png">
+                    </div>
+                    <div class="partner-item">
+                        <img src="assets/images/creditlink.png">
+                    </div>
+                    <div class="partner-item">
+                        <img src="assets/images/buddyloan.png">
+                    </div>
+                    <div class="partner-item">
+                        <img src="assets/images/ruloans.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/market.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/limited.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/fino.png">
+                    </div>
+                    <div class="partner-item">
+                        <img src="assets/images/airtel.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/paisabazar.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/dialbank.png">
+                    </div>
+
+                    <div class="partner-item">
+                        <img src="assets/images/paynearby.png">
+                    </div>
+                    <div class="partner-item">
+                        <img src="assets/images/phonepay.png">
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT ARROW -->
+            <button class="partner-arrow right" id="partnerNext">&#10095;</button>
+        </div>
+
+    </section>
+    <!-- ================= POPULAR SEARCHES ================= -->
+    <section class="popular-searches">
+
+        <h3>Popular Searches</h3>
+
+        <div class="search-tags">
+            <a href="#">Gold Loan Interest Rate</a>
+            <a href="#">Gold Loan Calculator</a>
+            <a href="#">Gold Loan Eligibility</a>
+            <a href="#">Gold Loan Per Gram</a>
+            <a href="#">Gold Loan Schemes</a>
+            <a href="#">Gold Rate Today</a>
+            <a href="#">KYC Documents for Gold Loan</a>
+            <a href="#">Gold Loan Locker Facilities</a>
+            <a href="#">Gold Loan Renewal Process</a>
+            <a href="#">Gold Loan Eligibility for NRIs</a>
+            <a href="#">Gold Investment</a>
+            <a href="#">Gold Loan Transfer</a>
+        </div>
+
+    </section>
+    <section class="muthoot-blog">
+
+        <div class="blog-title">
+            <h2>BLOG</h2>
+            <h3>LIFE TRANSFORMING STORIES</h3>
+        </div>
+
+        <div class="blog-layout">
+
+            <!-- LEFT BIG CARD -->
+            <div class="blog-card big-card">
+                <img src="assets/images/blog4.png">
+                <div class="blog-overlay">
+                    <p>Why Gold Is a Safe Haven Asset: Meaning, Benefits & Real Examples</p>
+                    <span class="blog-btn">KNOW MORE</span>
+                </div>
+            </div>
+
+            <!-- CENTER -->
+            <div class="blog-center">
+
+                <div class="blog-card mid-card">
+                    <img src="assets/images/blog12.png">
+                    <div class="blog-overlay">
+                        <p>Understanding Gold Bees: How it Works, Net Asset Value, Returns and More</p>
+                        <span class="blog-btn">KNOW MORE</span>
+                    </div>
+                </div>
+
+                <div class="center-text">
+                    <div class="text-card">
+                        <h4>Gold or Bitcoin – Best Investment for Value Retention</h4>
+                        <p>In the evolving world of investing, wealth preservation remains one of the most important...
+                        </p>
+                        <a href="#">Read More</a>
+                    </div>
+
+                    <div class="text-card">
+                        <h4>Gold vs Silver: Which is Better as an Investment?</h4>
+                        <p>Is silver a good investment? Or gold? It’s common for investors to get confused.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT STORIES -->
+            <div class="blog-right">
+
+                <div class="video-card">
+                    <img src="assets/images/story1.png">
+                    <span class="play-btn">▶</span>
+                    <p>Alok Saha from Kolkata expanded his Clothing Business.</p>
+                </div>
+
+                <div class="video-card">
+                    <img src="assets/images/story2.png">
+                    <span class="play-btn">▶</span>
+                    <p>Sakina Bano from Delhi established her Salon Business.</p>
+                </div>
+
+            </div>
+
+        </div>
+        <!-- ✅ VIEW MORE BUTTON (BOTTOM CENTER) -->
+        <div class="view-more">
+            <a href="blogs.html">VIEW MORE</a>
+        </div>
+
+    </section>
+    <section class="services-section">
+
+        <div class="services-title">
+            <h2>SERVICES WE PROVIDE</h2>
+        </div>
+
+        <!-- SLIDER WRAPPER -->
+        <div class="services-slider-wrapper">
+
+            <!-- LEFT ARROW -->
+            <button class="arrow left" id="leftBtn">&#10094;</button>
+
+            <!-- SLIDER -->
+            <div class="services-slider" id="servicesSlider">
+
+                <div class="service-card">
+                    <img src="assets/icons/gold1.png">
+                    <h4>Gold Loan</h4>
+                    <p>Avail loans instantly against your gold at attractive interest rates.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/cibil1.png">
+                    <h4>CREDIT SCORE</h4>
+                    <p>Significance of CIBIL/credit score in your loan application.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/personal.png">
+                    <h4>Personal Loan</h4>
+                    <p>Quick personal loans to meet your urgent financial requirements.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/small1.png">
+                    <h4>Business Loan</h4>
+                    <p>Expand your business with easy and flexible loan options.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/insurance1.png">
+                    <h4>Insurance</h4>
+                    <p>Secure your future with trusted insurance plans.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/sme1.png">
+                    <h4>SME Loan</h4>
+                    <p>SME Loan for all your Business needs.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/corporate1.png">
+                    <h4>CORPORATE BUSINESS LOAN</h4>
+                    <p>Corporate Business Loan at Best Interest rates.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+
+                <div class="service-card">
+                    <img src="assets/icons/vehicle1.png">
+                    <h4>VEHICLE LOAN</h4>
+                    <p>Hassle-free financing to bring home your dream car.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/mutual1.png">
+                    <h4>MUTUAL FUNDS</h4>
+                    <p>Let your money grow with our expert solutions.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/money1.png">
+                    <h4>MONEY TRANSFER</h4>
+                    <p>Send money across the world with our trusted services.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/ncd1.png">
+                    <h4>NCD</h4>
+                    <p>Substantial returns with liquidity and risk management.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/custom1.png">
+                    <h4>CUSTOM OFFERS</h4>
+                    <p>Take advantage of our best discount offers.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/pan1.png">
+                    <h4>PAN CARD</h4>
+                    <p>Simple and hassle-free procedures for getting your PAN Card.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/micro1.png">
+                    <h4>MICRO FINANCE</h4>
+                    <p>Create a sustainable livelihood with our micro finance solutions.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/digital1.png">
+                    <h4>DIGITAL AND CASHLESS</h4>
+                    <p>Cashless solutions for modern times.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/rewards1.png">
+                    <h4>MILLIGRAM REWARDS</h4>
+                    <p>Unique & Simple way to earn Gold with every transaction.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/nps1.png">
+                    <h4>NPS</h4>
+                    <p>Avail National Pension Scheme through us.</p>
+                    <a href="#">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="assets/icons/bank1.png">
+                    <h4>Bank Mapping</h4>
+                    <a href="#">Learn More</a>
+                </div>
+            </div>
+
+            <!-- RIGHT ARROW -->
+            <button class="arrow right" id="rightBtn">&#10095;</button>
+
+
+
+        </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section>
+        <div class="newsletter-container">
+            <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+
+            <div class="form-box">
+                <input type="email" id="email" placeholder="E-Mail" required>
+                <button onclick="submitEmail()">SUBMIT</button>
+            </div>
+
+            <p id="message" class="message"></p>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h4>SERVICES</h4>
+                <ul>
+                    <li><a href="gold-loan.html">Gold Loan</a></li>
+                    <li><a href="housing-finance.html">Housing Finance</a></li>
+                    <li><a href="personal-loan.html">Personal Loan</a></li>
+                    <li><a href="smallbusiness-loan.html">Small Business Loan</a></li>
+                    <li><a href="insurance.html">Insurance</a></li>
+                    <li><a href="sme-loan.html">SME Loan</a></li>
+                    <li><a href="corporate.html">Corporate Business Loan</a></li>
+                    <li><a href="vehicle.html">Vehicle Loan</a></li>
+                    <li><a href="mutual-funds.html">Mutual Funds</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>TOOLS & CALCULATOR</h4>
+                <ul>
+                    <li><a href="gold-loan.html">Gold Loan Calculator</a></li>
+                    <li><a href="personal-loan.html">Personal Loan Calculator</a></li>
+                    <li><a href="mutual-funds.html">Mutual Fund Calculator</a></li>
+                    <li><a href="cibil.html">CIBIL Score</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>NEWS</h4>
+                <ul>
+                    <li><a href="rating.html">Ratings</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER SERVICE</h4>
+                <ul>
+                    <li>Customer Service</li>
+                    <li><a href="notice-to-custoner.html"> Notice to Customer</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>POLICY</h4>
+                <ul>
+                    <li><a href="fair.html">Fair Practices Code</a></li>
+                    <li><a href="loan.html">Loan Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+
+                <h4>CONTACT</h4>
+                <ul>
+                    <li>General Queries</li>
+                    <li>NCD Queries</li>
+                    <li>Branch Locator</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>FOLLOW US ON</p>
+
+            <div class="social-icons">
+                <a href="#" class="icon facebook">
+                    <img src="assets/images/facebook.png" alt="Facebook">
+                </a>
+
+                <a href="#" class="icon twitter">
+                    <img src="assets/images/twitter.png" alt="Twitter">
+                </a>
+
+                <a href="#" class="icon youtube">
+                    <img src="assets/images/youtube.png" alt="YouTube">
+                </a>
+
+                <a href="#" class="icon instagram">
+                    <img src="assets/images/instagram.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+
+
+        <h4 style="margin-top:20px;">DOWNLOAD APP</h4>
+        <img src="assets/images/unnamed.webp" style="width:130px;">
+        <img src="assets/images/google-play.webp" style="width:130px;">
+        <img src="assets/images/app-store.webp" style="width:130px;">
+        </div>
+
+        <div class="footer-disclaimer">
+            <p>
+                Beware of spam mails sent by fraudsters in the name of TezTecch GROUP/TezTecch FINANCE offering loans in
+                Indian Rupee/Foreign currencies.
+                TezTecch Finance Ltd Sanctions loans only against pledge of gold ornaments.
+            </p>
+
+            <p>
+                TezTecch FINANCE LTD.<br>
+                Reg Office: Muthoot Finance Limited, NH Bypass, Palarivattom, Kochi - 682028 Kerala, India.<br>
+                ©2024 All Rights Reserved. Privacy Policy.
+            </p>
+        </div>
+
+    </footer>
+
+
+
+
+
+
+    <script>
+        function openGoldTab(tabId, btn) {
+
+            // Hide all tab panels
+            document.querySelectorAll('.tab-panel').forEach(panel => {
+                panel.classList.remove('active');
+            });
+
+            // Remove active from buttons
+            document.querySelectorAll('.tab-btn').forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Show selected tab
+            document.getElementById(tabId).classList.add('active');
+            btn.classList.add('active');
+        }
+    </script>
+    <script>
+        const amount = document.getElementById("loanAmount");
+        const amountBubble = document.getElementById("amountBubble");
+
+        const tenure = document.getElementById("loanTenure");
+        const tenureBubble = document.getElementById("tenureBubble");
+        const tenureMonths = document.getElementById("tenureMonths");
+
+        amount.oninput = () => {
+            amountBubble.innerText = "₹" + amount.value;
+        };
+
+        tenure.oninput = () => {
+            tenureBubble.innerText = tenure.value + " Days";
+            tenureMonths.innerText = Math.round(tenure.value / 30);
+        };
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const track = document.querySelector(".testimonial-track");
+            const cards = document.querySelectorAll(".testimonial-card");
+            const prev = document.getElementById("prevBtn");
+            const next = document.getElementById("nextBtn");
+
+            const cardWidth = cards[0].offsetWidth + 30; // gap included
+            const visibleCards = 3;
+            const maxIndex = cards.length - visibleCards;
+
+            let index = 0;
+
+            next.addEventListener("click", () => {
+                if (index < maxIndex) {
+                    index++;
+                    track.style.transform = `translateX(-${index * cardWidth}px)`;
+                }
+            });
+
+            prev.addEventListener("click", () => {
+                if (index > 0) {
+                    index--;
+                    track.style.transform = `translateX(-${index * cardWidth}px)`;
+                }
+            });
+
+        });
+    </script>
+    <script>
+        document.querySelectorAll(".faq-question").forEach(question => {
+            question.addEventListener("click", () => {
+
+                const item = question.parentElement;
+
+                document.querySelectorAll(".faq-item").forEach(faq => {
+                    if (faq !== item) {
+                        faq.classList.remove("active");
+                        faq.querySelector(".faq-icon").innerText = "+";
+                    }
+                });
+
+                item.classList.toggle("active");
+                const icon = question.querySelector(".faq-icon");
+                icon.innerText = item.classList.contains("active") ? "−" : "+";
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const track = document.querySelector(".partners-track");
+            const items = document.querySelectorAll(".partner-item");
+            const prev = document.getElementById("partnerPrev");
+            const next = document.getElementById("partnerNext");
+
+            const itemWidth = items[0].offsetWidth + 40;
+            const visible = 4;
+            const maxIndex = items.length - visible;
+
+            let index = 0;
+
+            next.addEventListener("click", () => {
+                if (index < maxIndex) {
+                    index++;
+                    track.style.transform = `translateX(-${index * itemWidth}px)`;
+                }
+            });
+
+            prev.addEventListener("click", () => {
+                if (index > 0) {
+                    index--;
+                    track.style.transform = `translateX(-${index * itemWidth}px)`;
+                }
+            });
+
+        });
+    </script>
+    <script>
+        const slider = document.getElementById("servicesSlider");
+        const leftBtn = document.getElementById("leftBtn");
+        const rightBtn = document.getElementById("rightBtn");
+
+        rightBtn.addEventListener("click", () => {
+            slider.scrollLeft += 300;
+        });
+
+        leftBtn.addEventListener("click", () => {
+            slider.scrollLeft -= 300;
+        });
+    </script>
+
+    <script>
+        // Initialize EmailJS
+        (function () {
+            emailjs.init("SkxjZOnzlku9U8a0C");
+        })();
+
+        function submitEmail() {
+            var emailInput = document.getElementById("email");
+            var email = emailInput.value.trim();
+            var message = document.getElementById("message");
+
+            if (email === "") {
+                message.textContent = "Please enter email!";
+                message.className = "message error";
+                return;
+            }
+
+            // Check if already subscribed
+            var storedEmails = JSON.parse(localStorage.getItem("subscribedEmails")) || [];
+            if (storedEmails.includes(email)) {
+                message.textContent = "You are already subscribed!";
+                message.className = "message error";
+                return;
+            }
+
+            message.textContent = "Subscribing...";
+            message.className = "message";
+
+            // EmailJS Parameters
+            var templateParams = {
+                user_email: email,
+                message: "A new user has subscribed to TezTecch Finance newsletter! Email: " + email
+            };
+
+            emailjs.send('service_pj897mq', 'template_8bmnquh', templateParams, 'SkxjZOnzlku9U8a0C')
+                .then(function (response) {
+                    // Save to localStorage
+                    storedEmails.push(email);
+                    localStorage.setItem("subscribedEmails", JSON.stringify(storedEmails));
+                    message.textContent = "Thanks for subscribing!";
+                    message.className = "message success";
+                    emailInput.value = "";
+                }, function (error) {
+                    console.error('EmailJS FAILED...', error);
+                    message.textContent = "Something went wrong. Please try again.";
+                    message.className = "message error";
+                });
+        }
+    </script>
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

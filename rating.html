@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rating Page</title>
+  <link rel="stylesheet" href="assets/css/rating.css">
+</head>
+<body>
+
+
+<!-- Breadcrumb -->
+<div class="breadcrumb">
+  <a href="#">Home</a>  >  <span>Rating</span>
+</div>
+
+<!-- Hero Section -->
+<section class="rating-hero">
+  <div class="left-content">
+    <span class="rating-label">RATINGS</span>
+    <h1>
+      <span class="black">WE</span><br>
+      <span class="red">VALUE</span>   </span><span class="black">YOUR</span><br> 
+      <span class="red">FEEDBACK</span>
+    </h1>
+  </div>
+</section>
+
+<!-- CONTENT SECTION -->
+<section class="content">
+
+  <h1 class="main-title">RATINGS</h1>
+
+  <p>
+    <b>ICRA has assigned an “IPO Grade 4″, indicating above-average fundamentals to the proposed Initial Public Offering of TezTecch Finance Limited (TFL).</b><br>
+    ICRA assigns an IPO grading on a scale of IPO Grade 5 through IPO Grade 1, with Grade 5 indicating strong fundamentals.
+</p>
+
+  <p>
+   <b>CRISIL has assigned a CRISIL IPO grade of ’4/5′ (pronounced “four on five”) to the proposed IPO of TezTecch Finance Ltd (TezTecch Finance).</b><br>
+   This grade indicates that the fundamentals of the IPO are above average relative to other listed equity securities in India.
+</p>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section>
+<div class="newsletter-container">
+  <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+  
+  <div class="newsletter-form">
+    <input type="email" id="email" placeholder="E-Mail" required>
+    <button onclick="submitEmail()">SUBMIT</button>
+  </div>
+
+  <p id="message" class="message"></p>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+     <div class="footer-col">
+    <h4>SERVICES</h4>
+    <ul>
+        <li><a href="gold-loan.html">Gold Loan</a></li>
+        <li><a href="housing-finance.html">Housing Finance</a></li>
+        <li><a href="personal-loan.html">Personal Loan</a></li>
+        <li><a href="smallbusiness-loan.html">Small Business Loan</a></li>
+        <li><a href="insurance.html">Insurance</a></li>
+        <li><a href="sme-loan.html">SME Loan</a></li>
+        <li><a href="corporate.html">Corporate Business Loan</a></li>
+        <li><a href="vehicle.html">Vehicle Loan</a></li>
+        <li><a href="mutual-funds.html">Mutual Funds</a></li>
+    </ul>
+</div>
+
+        <div class="footer-col">
+            <h4>TOOLS & CALCULATOR</h4>
+            <ul>
+                <li><a href="gold-loan.html">Gold Loan Calculator</a></li>
+                <li><a href="personal-loan.html">Personal Loan Calculator</a></li>
+                <li><a href="mutual-funds.html">Mutual Fund Calculator</a></li>
+                <li><a href="cibil.html">CIBIL Score</a></li>
+            </ul>
+            </div>
+<div class="footer-col">
+             <h4>NEWS</h4>
+            <ul>
+                <li>Ratings</li>
+                <li>BLOG</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>CUSTOMER SERVICE</h4>
+            <ul>
+                <li>Customer Service</li>
+                <li>Special Notice to Customer</li>
+                </ul>
+        </div>
+       
+
+        <div class="footer-col">
+            <h4>POLICY</h4>
+            <ul>
+               <li><a href="fair.html">Fair Practices Code</a></li>   
+                <li><a href="loan.html">Loan Policy</a></li>
+            </ul>
+            </div>
+
+             <div class="footer-col">
+
+           <h4>CONTACT</h4>
+            <ul>
+                <li>General Queries</li>
+                <li>NCD Queries</li>
+                <li>Branch Locator</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+    <p>FOLLOW US ON</p>
+
+    <div class="social-icons">
+        <a href="#" class="icon facebook">
+            <img src="assets/images/facebook.png" alt="Facebook">
+        </a>
+
+        <a href="#" class="icon twitter">
+            <img src="assets/images/twitter.png" alt="Twitter">
+        </a>
+
+        <a href="#" class="icon youtube">
+            <img src="assets/images/youtube.png" alt="YouTube">
+        </a>
+
+        <a href="#" class="icon instagram">
+            <img src="assets/images/instagram.png" alt="Instagram">
+        </a>
+    </div>
+</div>
+
+
+    <h4 style="margin-top:20px;">DOWNLOAD APP</h4>
+    <img src="assets/images/unnamed.webp" style="width:130px;">
+    <img src="assets/images/google-play.webp" style="width:130px;">
+    <img src="assets/images/app-store.webp" style="width:130px;">
+</div>
+
+<div class="footer-disclaimer">
+    <p>
+        Beware of spam mails sent by fraudsters in the name of TezTecch GROUP/TezTecch FINANCE offering loans in Indian Rupee/Foreign currencies. 
+        TezTecch Finance Ltd Sanctions loans only against pledge of gold ornaments.
+    </p>
+
+    <p>
+        TezTecch FINANCE LTD.<br>
+        Reg Office: Muthoot Finance Limited, NH Bypass, Palarivattom, Kochi - 682028 Kerala, India.<br>
+        ©2024 All Rights Reserved. Privacy Policy.
+    </p>
+</div>
+
+</footer>
+
+<script>
+function submitEmail() {
+  var emailInput = document.getElementById("email");
+  var email = emailInput.value.trim();
+  var message = document.getElementById("message");
+
+  if (email === "") {
+    message.textContent = "Please enter email!";
+    message.className = "message error";
+    
+    return;
+  }
+
+  // Get stored emails
+  var storedEmails = JSON.parse(localStorage.getItem("subscribedEmails")) || [];
+
+  if (storedEmails.includes(email)) {
+    message.textContent = "Email already exists!";
+    message.className = "message error";
+  } else {
+    storedEmails.push(email);
+    localStorage.setItem("subscribedEmails", JSON.stringify(storedEmails));
+    message.textContent = "Thanks for subscribing!";
+    message.className = "message success";
+    emailInput.value = "";
+  }
+}
+</script>
+</body>
+</html>

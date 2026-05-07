@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan Policy</title>
+<link rel="stylesheet" href="assets/css/fair.css">
+<!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  Home &nbsp;›&nbsp; Fair Practice
+</div>
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag"></span>
+    <h1>
+      <span class="red"></span> 
+      <span class="black"></span>
+    </h1>
+  </div>
+</section>
+
+<h1 class="main-title">Fair PRACTICES</h1>
+
+<P>
+    This Fair Practices Code has been framed with a view to providing to all its stake holders, especially customers an effective overview of the practices followed by the Company while offering its products and services. This Fair Practices Code has been prepared taking into account the “Guidelines on Fair Practices Code for NBFCs” issued by the Reserve Bank of India and is updated from time to time and aims to enable customers to take informed decisions in respect of the facilities and services offered by the Company.
+</P>
+<!-- Contact Form -->
+<section class="contact">
+    <h2>WRITE TO US</h2>
+
+    <form id="feedbackForm" onsubmit="sendFeedback(event)">
+        <div class="row">
+            <input type="text" id="feedbackName" placeholder="Name*" required>
+            <input type="text" id="feedbackPhone" placeholder="Phone*" required>
+            <input type="email" id="feedbackEmail" placeholder="Email*" required>
+        </div>
+
+        <textarea id="feedbackMessage" placeholder="Feedback*" required></textarea>
+
+        <button type="submit" id="feedbackBtn">SEND MESSAGE</button>
+        <p id="feedbackStatus" style="text-align:center; margin-top:10px; font-weight:600;"></p>
+    </form>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section>
+<div class="newsletter-container">
+  <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+  
+  <div class="form-box">
+    <input type="email" id="email" placeholder="E-Mail" required>
+    <button onclick="submitEmail()">SUBMIT</button>
+  </div>
+
+  <p id="message" class="message"></p>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+     <div class="footer-col">
+    <h4>SERVICES</h4>
+    <ul>
+        <li><a href="gold-loan.html">Gold Loan</a></li>
+        <li><a href="housing-finance.html">Housing Finance</a></li>
+        <li><a href="personal-loan.html">Personal Loan</a></li>
+        <li><a href="smallbusiness-loan.html">Small Business Loan</a></li>
+        <li><a href="insurance.html">Insurance</a></li>
+        <li><a href="sme-loan.html">SME Loan</a></li>
+        <li><a href="corporate.html">Corporate Business Loan</a></li>
+        <li><a href="vehicle.html">Vehicle Loan</a></li>
+        <li><a href="mutual-funds.html">Mutual Funds</a></li>
+    </ul>
+</div>
+
+        <div class="footer-col">
+            <h4>TOOLS & CALCULATOR</h4>
+            <ul>
+                <li><a href="gold-loan.html">Gold Loan Calculator</a></li>
+                <li><a href="personal-loan.html">Personal Loan Calculator</a></li>
+                <li><a href="mutual-funds.html">Mutual Fund Calculator</a></li>
+                <li><a href="cibil.html">CIBIL Score</a></li>
+            </ul>
+            </div>
+<div class="footer-col">
+             <h4>NEWS</h4>
+            <ul>
+                <li><a href="rating.html">Ratings</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>CUSTOMER SERVICE</h4>
+            <ul>
+                <li>Customer Service</li>
+                <li><a href="notice-to-custoner.html"> Notice to Customer</a></li>
+                </ul>
+        </div>
+       
+
+        <div class="footer-col">
+            <h4>POLICY</h4>
+            <ul>
+                <li><a href="fair.html">Fair Practices Code</a></li>   
+                <li><a href="loan.html">Loan Policy</a></li>
+            </ul>
+            </div>
+
+             <div class="footer-col">
+
+           <h4>CONTACT</h4>
+            <ul>
+                <li>General Queries</li>
+                <li>NCD Queries</li>
+                <li>Branch Locator</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+    <p>FOLLOW US ON</p>
+
+    <div class="social-icons">
+        <a href="#" class="icon facebook">
+            <img src="assets/images/facebook.png" alt="Facebook">
+        </a>
+
+        <a href="#" class="icon twitter">
+            <img src="assets/images/twitter.png" alt="Twitter">
+        </a>
+
+        <a href="#" class="icon youtube">
+            <img src="assets/images/youtube.png" alt="YouTube">
+        </a>
+
+        <a href="#" class="icon instagram">
+            <img src="assets/images/instagram.png" alt="Instagram">
+        </a>
+    </div>
+</div>
+
+
+    <h4 style="margin-top:20px;">DOWNLOAD APP</h4>
+    <img src="assets/images/unnamed.webp" style="width:130px;">
+    <img src="assets/images/google-play.webp" style="width:130px;">
+    <img src="assets/images/app-store.webp" style="width:130px;">
+</div>
+
+<div class="footer-disclaimer">
+    <p>
+        Beware of spam mails sent by fraudsters in the name of TezTecch GROUP/TezTecch FINANCE offering loans in Indian Rupee/Foreign currencies. 
+        TezTecch Finance Ltd Sanctions loans only against pledge of gold ornaments.
+    </p>
+
+    <p>
+        TezTecch FINANCE LTD.<br>
+        Reg Office: Muthoot Finance Limited, NH Bypass, Palarivattom, Kochi - 682028 Kerala, India.<br>
+        ©2024 All Rights Reserved. Privacy Policy.
+    </p>
+</div>
+
+</footer>
+
+<script>
+// Initialize EmailJS
+(function() {
+    emailjs.init("SkxjZOnzlku9U8a0C");
+})();
+
+// Feedback Form - Send to Gmail via EmailJS
+function sendFeedback(e) {
+  e.preventDefault();
+
+  var name = document.getElementById("feedbackName").value.trim();
+  var phone = document.getElementById("feedbackPhone").value.trim();
+  var email = document.getElementById("feedbackEmail").value.trim();
+  var feedback = document.getElementById("feedbackMessage").value.trim();
+  var status = document.getElementById("feedbackStatus");
+  var btn = document.getElementById("feedbackBtn");
+
+  if (!name || !phone || !email || !feedback) {
+    status.textContent = "Please fill all fields!";
+    status.style.color = "red";
+    return;
+  }
+
+  btn.textContent = "SENDING...";
+  btn.disabled = true;
+  status.textContent = "";
+
+  var templateParams = {
+    from_name: name,
+    phone: phone,
+    user_email: email,
+    message: "[Feedback from Fair Practices Page]\n\nName: " + name + "\nPhone: " + phone + "\nEmail: " + email + "\nFeedback: " + feedback
+  };
+
+  emailjs.send('service_pj897mq', 'template_8bmnquh', templateParams, 'SkxjZOnzlku9U8a0C')
+    .then(function(response) {
+      status.textContent = "✅ Message sent successfully!";
+      status.style.color = "green";
+      document.getElementById("feedbackForm").reset();
+      btn.textContent = "SEND MESSAGE";
+      btn.disabled = false;
+    }, function(error) {
+      console.error('EmailJS FAILED...', error);
+      status.textContent = "❌ Failed to send. Please try again.";
+      status.style.color = "red";
+      btn.textContent = "SEND MESSAGE";
+      btn.disabled = false;
+    });
+}
+
+// Newsletter Subscribe
+function submitEmail() {
+  var emailInput = document.getElementById("email");
+  var email = emailInput.value.trim();
+  var message = document.getElementById("message");
+
+  if (email === "") {
+    message.textContent = "Please enter email!";
+    message.className = "message error";
+    return;
+  }
+
+  var storedEmails = JSON.parse(localStorage.getItem("subscribedEmails")) || [];
+
+  if (storedEmails.includes(email)) {
+    message.textContent = "Email already exists!";
+    message.className = "message error";
+  } else {
+    storedEmails.push(email);
+    localStorage.setItem("subscribedEmails", JSON.stringify(storedEmails));
+    message.textContent = "Thanks for subscribing!";
+    message.className = "message success";
+    emailInput.value = "";
+  }
+}
+</script>
+</body>
+</html>
